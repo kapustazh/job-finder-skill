@@ -1,8 +1,9 @@
 # Find and verify jobs
 
-Translate the personal profile into hard gates and preferences. Hard gates must
-be explicit user requirements. Do not assume the original author's German market,
-Python stack, 20–25 hours, remote-only policy or salary applies to another person.
+Translate the current user's profile into hard gates and preferences. Hard gates
+must be explicit user requirements. Use only that user's chosen profession,
+skills, locations, working arrangements and salary expectations. The number of
+vacancies comes from their request (for example, ten), not a fixed package quota.
 
 Search in bounded batches across employer career sites and discovery sources.
 Check the existing tracker/research log first and avoid revisiting unchanged
