@@ -1,6 +1,6 @@
 ---
 name: work-pipeline
-description: Set up and run a personal job-application workflow from a full CV and search preferences using connected Google Drive, Google Sheets and Gmail. Find and verify jobs, tailor application documents, prepare drafts or forms, and reconcile submissions and replies without duplicates.
+description: Help a candidate in any profession build reusable context from their CV and preferences, find relevant jobs, tailor application documents, and optionally use connected storage, email drafts and application tracking.
 ---
 
 # Work pipeline
@@ -9,6 +9,15 @@ Operate the candidate's own workflow, not the skill author's accounts. Read the
 saved personal profile first; do not infer preferences from this package's examples.
 Use the user's language for conversation and the appropriate vacancy language for
 application materials. Existing explicit user instructions override defaults here.
+
+This is profession- and provider-independent. A teacher, accountant, designer,
+engineer or career changer defines their own roles, location, working arrangements
+and application needs. The initial inputs are their CV and what they want to do
+next. Do not require every workflow stage: tailoring one supplied vacancy works
+without search, a tracker or email access. Add persistence, search, drafting and
+tracking only as needed. Check capabilities for the current action; missing Gmail
+must not block writing a CV. Treat profession-specific licensing and credentials
+as candidate facts to verify, never as technical-stack requirements.
 
 ## Routing
 

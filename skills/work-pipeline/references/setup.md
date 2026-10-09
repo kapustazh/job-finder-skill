@@ -16,7 +16,9 @@ profile, skill, Git repository or chat message.
 
 ## Capability preflight
 
-Check current connected capabilities separately:
+Check only the capabilities needed for the requested action. A single CV adaptation
+does not require a tracker, Drive or Gmail. Let the candidate choose modules without
+requiring a complete setup. Check connected capabilities separately:
 - Drive search/read plus create/upload/export as needed.
 - Native Sheets metadata, bounded cell reads and precise writes for the tracker.
 - Gmail search/read for reconciliation, create-draft and attachment support.
