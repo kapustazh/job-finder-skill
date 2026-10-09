@@ -1,0 +1,14 @@
+interface:
+  display_name: "Work Pipeline"
+  short_description: "Job search, tailored CVs, Gmail drafts and tracking"
+  default_prompt: "Use $work-pipeline to set up my job search from my CV and preferences, using my connected Google Drive and Gmail."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "google_drive"
+      description: "An authenticated Google Drive connection with Docs, Sheets and file operations; configured by the user."
+    - type: "mcp"
+      value: "gmail"
+      description: "An authenticated Gmail connection for sent-mail and reply reconciliation and unsent drafts; configured by the user."
+policy:
+  allow_implicit_invocation: true
