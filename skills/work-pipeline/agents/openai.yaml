@@ -1,0 +1,6 @@
+interface:
+  display_name: "Work Pipeline"
+  short_description: "Personal CV context, job search and application drafts"
+  default_prompt: "Use $work-pipeline with my CV and preferences to help with the job applications I choose."
+policy:
+  allow_implicit_invocation: true

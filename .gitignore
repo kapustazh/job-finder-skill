@@ -1,0 +1,10 @@
+# Candidate-specific material must never become part of the distributable skill.
+private/
+state/
+output/
+tmp/
+.env
+.env.*
+*.credentials.json
+token.json
+__pycache__/
