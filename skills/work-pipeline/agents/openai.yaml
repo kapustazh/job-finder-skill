@@ -1,6 +1,8 @@
 interface:
-  display_name: "Work Pipeline"
-  short_description: "Personal CV context, job search and application drafts"
-  default_prompt: "Use $work-pipeline with my CV and preferences to help with the job applications I choose."
+  display_name: "Work Skill"
+  short_description: "Edit resumes and letters with facts and explained changes"
+  icon_small: "./assets/white-collar.png"
+  icon_large: "./assets/white-collar.png"
+  default_prompt: "Use $work-pipeline to improve my resume or application letter, preserve my facts and explain the important changes."
 policy:
   allow_implicit_invocation: true

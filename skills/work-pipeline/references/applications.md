@@ -1,10 +1,14 @@
 # Documents, drafts and forms
 
-First read the current profile, exact vacancy, required documents, recipient and
-previous sent mail/drafts/tracker for that company and role. The application key
-and duplicate rules are in [tracker.md](tracker.md). Do not prepare a second
-application when one exists; update an unsent draft or follow the employer's
-requested continuation route.
+For independent document edits use [editing.md](editing.md); email access and a
+tracker are not prerequisites. For new outreach read the current profile, exact
+vacancy, required documents, recipient and the company-wide contact history in
+[tracker.md](tracker.md). Check before preparation and immediately before any
+authorized send/submission. A prior contact blocks another draft or submission,
+including an employer-requested portal continuation, unless the user directly
+instructs repeat contact with this specific company. A native mailbox draft may be
+updated only after this gate; independent editing of user-supplied text remains
+available without mailbox access. Do not infer permission from an employer request.
 
 ## Tailoring
 
@@ -53,9 +57,15 @@ remove/replace the stale upload and verify it. Preserve user edits and explicit
 do-not-send instructions. Leave unsupported questions for the user rather than
 fabricating answers. Follow the client's consent/submission permissions.
 
-For send/submission expressly authorized by the user, check duplicates immediately
-before final action and verify sent-mail or a genuine submission confirmation.
+For send/submission expressly authorized by the user, check company-wide history
+immediately before final action and verify sent-mail or a genuine confirmation.
 An unclicked static success message, page HTML template or enabled submit button
 is not proof. On server error or ambiguous outcome, check receipt/sent evidence
-before retrying; do not auto-resend indefinitely. A requested email-to-portal
-continuation remains one application. Record failures without marking `Waiting`.
+before any further action. Do not retry or switch addresses/channels blindly.
+Record an uncertain result in the ledger and block further contact until resolved.
+After a verified send, immediately persist company/aliases, recipient, channel,
+timestamp and message/submission ID in the authoritative ledger and verify readback.
+Record delivery failures too; they block repeat contact. If logging fails, stop
+outreach and reconcile the sent item before any future action. Record failures
+without marking `Waiting`. An explicitly authorized portal continuation stays one
+application in statistics but is still a repeat contact for the history gate.
