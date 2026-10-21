@@ -16,6 +16,13 @@ Projects (link, individual contribution, technologies, outcome): unknown
 Portfolio / GitHub / LinkedIn: unknown
 Facts that must not be claimed: unknown
 
+## Editing preferences
+Document language and target market: infer from request or ask
+Edit depth (critique / light edit / rewrite / tailor / translate): per request
+Tone and length constraints: per request
+Approved template and source version: unknown
+Candidate context (early career / experienced / career change / return): optional
+
 ## Search preferences
 Roles and primary stack: unknown
 Seniority: unknown
@@ -40,12 +47,15 @@ Tracker spreadsheet URL / ID and exact tab mapping: unknown
 Gmail account identity: unknown
 Available tool capabilities / missing integrations: unknown
 Private research-log URL or path: unknown
+Authoritative contact-history ledger URL or absolute path: use workspace instructions first
+Mailbox identities and historical aliases to check: unknown
 
 ## Action preferences
 Draft creation: ask user at onboarding
 Application sending: draft-only unless explicitly authorized
 Form submission: prepare-only unless explicitly authorized
-Follow-up timing: user choice; example 14 days, not a rejection rule
+Repeat company contact: blocked, including bounced messages, unless directly requested for that company
+Waiting-age review threshold: user choice; not a rejection or follow-up authorization
 Search state: not started
 Scheduling: none unless explicitly configured
 

@@ -1,57 +1,72 @@
-# Подключения и хранение
+# Connections and private storage
 
-## Рекомендуемый вариант для друга
+Independent resume and letter editing uses the supplied text or files. Do not ask
+the candidate to connect an account or complete search onboarding just to edit a
+document. Add a connection only for a requested action that needs it.
 
-Установить этот скилл и подключить доступные в его клиенте **Google Drive** и
-**Gmail** через обычный интерфейс подключений. Каждый пользователь входит в свой
-Google-аккаунт и предоставляет доступ самостоятельно. Проверить чтение личного
-файла, чтение/запись тестовой таблицы и создание несентого черновика в своём Gmail.
-Не проверять отправку письмом реальному работодателю.
+## Optional capabilities
 
-Google Drive используется для исходного CV, личного профиля, критериев, шаблонов,
-сгенерированных документов и журнала проверок. Google Sheets — для статусов и
-статистики. Gmail — для черновиков, вложений и проверки отправок/ответов.
-Они не заменяют веб-поиск и инструменты генерации документов.
+| Requested action | Capability needed |
+| --- | --- |
+| Edit an existing CV or letter in chat | Read the candidate's supplied material |
+| Generate PDF/DOCX | Document generation plus rendering/inspection tools |
+| Find current vacancies or verify company facts | Current web search and page reads |
+| Save documents in Google Drive | The user's own connected Drive read/write/upload tools |
+| Track applications in Google Sheets | The user's own connected Sheets range reads/writes |
+| Prepare new outreach | Authoritative contact ledger, complete relevant Gmail history and known portal records |
+| Create a native unsent email draft | Contact-history gate plus draft/attachment tools |
+| Prepare an application form | Contact-history gate plus browser/form/upload tools |
+| Send or submit | Explicit user authorization, history gate, supported action and verifiable receipt |
 
-## Выбор хранилища
+Google Drive access does not imply Gmail access. A missing capability should block
+only the dependent action. Do not claim a file was saved or an email draft created
+when only chat text exists.
 
-При первом запуске пользователь говорит, например: «Храни в Google Drive» или
-передаёт ссылку на свою папку и таблицу. Скилл сохраняет выбор и точные ссылки в
-личном `WORK_PROFILE.md` (или Google Doc с таким назначением).
-Пожелания можно написать в чате: скилл переносит их в профиль. Документ становится
-источником настроек для следующей сессии; изменение в чате нужно сохранить в нём.
-Ссылку на профиль лучше закрепить в инструкции своего проекта/чата.
+## Each candidate uses their own account
 
-Можно выбрать локальную папку или режим только чата. Это не требует переписывать
-скилл, но возможности синхронизации и доступа в следующей сессии отличаются.
-Не смешивать профили разных людей и не публиковать CV/почту в репозитории.
+Connect supported services through the client's normal account connection flow.
+The user signs in and grants access themselves. Tool names and availability vary
+by client/provider. Discover actual read/write/draft capabilities; do not invent
+MCP server addresses, OAuth clients or a connection that is not available.
 
-## Что делает MCP, а что делает скилл
+For an integration check, use the user's private test material: read the selected
+folder, read/write a test table range or create a clearly marked unsent test draft
+to the user's own address. Do not test by contacting a real employer. Never store
+passwords or tokens in the profile, repository, generated documents or chat.
 
-MCP предоставляет доступные операции с аккаунтом. Скилл объясняет, как их сочетать
-в рабочий процесс. Авторизация, разрешения и сервер — не часть текста `SKILL.md`.
-Google Drive и Gmail — необязательные возможности, а не жёсткие зависимости
-скилла. Их названия могут отличаться у другого провайдера; агент проверяет
-реально доступные инструменты, а не полагается на наличие этих строк.
+## Storage choice
 
-В этом репозитории **нет встроенного Google MCP-сервера**, адреса собственного
-сервиса, OAuth-клиента или фонового демона. Нельзя честно сделать установку
-«подключающей Google» одним только скиллом. Для первого использования достаточно
-существующих подключений. Для отдельного устанавливаемого плагина с собственным
-MCP понадобятся реальный сервер, OAuth, настройки Google API и тестирование
-изолированных пользовательских аккаунтов. Не следует подставлять вымышленные
-MCP-адреса или токен автора в распространяемый пакет.
+Use the candidate's selected private Drive folder, local directory or chat-only
+mode. Record exact private resource URLs/IDs or absolute local paths in their
+`WORK_PROFILE.md`, based on the [profile template](../skills/work-pipeline/assets/WORK_PROFILE.template.md).
+Use existing folders/tables when supplied; creating a new workspace must be within
+the user's authorized scope. Do not mix candidate profiles.
 
-Создание PDF и его загрузка выполняются агентом доступными инструментами.
-Конкретное окружение может требовать подтверждение загрузки или отправки.
-Скилл эти разрешения не обходит. Автономный повторяющийся поиск — отдельная
-автоматизация клиента, а не свойство установленного MCP.
+When saving, verify metadata and readback in the intended location. A locally
+generated file is not stored in Drive until upload is verified. Chat-only mode
+cannot guarantee profile discovery in a later session. Keep personal material
+outside this public repository; ignored directories do not replace access controls.
 
-## Официальные источники
+## Persistent contact history
 
-- [Skills и MCP-инструменты](https://developers.openai.com/plugins/build/skills)
-- [Упаковка плагина и реальные MCP-подключения](https://developers.openai.com/plugins/build/plugins)
-- [OAuth для MCP](https://developers.openai.com/plugins/build/auth)
+Use the exact ledger location mandated by the user's workspace instructions;
+otherwise record their authoritative location in the private profile. Never use an
+empty replacement ledger to bypass earlier contacts. Company aliases, brands,
+domains, recipients, portal applications and all relevant mailbox identities must
+be reconciled before new outreach. Existing contact and delivery failures block
+repeat contact unless the user directly requests it for the named company.
+Unavailable or uncertain history blocks outreach; independent editing can continue.
 
-Документация проверена 10 октября 2026 года. Интерфейс и доступность подключений
-могут отличаться: проверяйте возможности своего клиента.
+Immediately log each authorized send with company, recipient, channel, timestamp
+and message/submission ID, then verify the write. After a timeout inspect sent mail
+or portal evidence before taking further action. See the complete
+[contact and reconciliation rules](../skills/work-pipeline/references/tracker.md).
+
+## What the package provides
+
+This is an instruction skill with a profile template and brand asset. It contains
+no Google MCP server, OAuth implementation, mail transport, bundled document export
+engine or background daemon. Installing it does not connect Google or start a
+scheduler. Recurring work requires separately configured automation requested by
+the user. The assistant and connected services retain their own permissions and
+data-handling terms; the skill cannot override them.

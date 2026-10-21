@@ -1,6 +1,6 @@
 ---
 name: work-pipeline
-description: Help a candidate in any profession build reusable context from their CV and preferences, find relevant jobs, tailor application documents, and optionally use connected storage, email drafts and application tracking.
+description: Edit, rewrite or translate resumes, cover letters and application emails with factual grounding and explained changes for candidates in any profession. Optionally find jobs, prepare email drafts and track applications using the candidate's connected tools.
 ---
 
 # Work pipeline
@@ -9,6 +9,10 @@ Operate the candidate's own workflow, not the skill author's accounts. Read the
 saved personal profile first; do not infer preferences from this package's examples.
 Use the user's language for conversation and the appropriate vacancy language for
 application materials. Existing explicit user instructions override defaults here.
+
+Start with the document the user wants to improve. Return a usable revision,
+explain consequential changes and flag unsupported claims. A complete career
+history rewrite means new wording and structure, never invented experience.
 
 This is profession- and provider-independent. A teacher, accountant, designer,
 engineer or career changer defines their own roles, location, working arrangements
@@ -22,6 +26,7 @@ as candidate facts to verify, never as technical-stack requirements.
 ## Routing
 
 - First run, storage or preference changes: [setup.md](references/setup.md).
+- Editing, rewriting, translating or reviewing CVs and letters: [editing.md](references/editing.md).
 - Finding/verifying roles or revisiting exclusions: [search.md](references/search.md).
 - CV, cover letters, email drafts or application forms: [applications.md](references/applications.md).
 - Tracking, responses, duplicate prevention or statistics: [tracker.md](references/tracker.md).
@@ -38,8 +43,13 @@ parser or replacement application unless the user requests it.
    Record uncertainty; never invent degrees, enrollment, certificates, tools or ownership.
 2. Read current external state before claiming an application was sent or a reply
    received. Never treat a previous assistant statement as proof of external action.
-3. Check company, role, aliases, sent mail, drafts and tracker before preparing or
-   submitting. Resubmission through a requested portal is normally the same application.
+3. Before preparing new outreach, check the persistent contact ledger and complete
+   relevant Gmail history by company, brands, domains and recipients, including
+   portal records. Any prior sent contact, even a delivery failure, blocks another
+   contact across roles, employees, addresses, channels and sessions. Missing or
+   uncertain history blocks outreach. Only a new direct instruction naming that
+   company and explicitly requesting repeat contact overrides this rule; a general
+   instruction to continue applying does not. See [tracker.md](references/tracker.md).
 4. Keep advertised terms, proposed terms and employer-agreed terms separate.
    A student lead can support an ordinary part-time proposal, not a false student application.
 5. Use explicit evidence for active hiring, hours, pay, contract, country eligibility

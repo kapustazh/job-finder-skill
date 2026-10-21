@@ -1,5 +1,34 @@
 # Tracker and mail reconciliation
 
+## Company-wide contact gate
+
+The persistent contact ledger is separate from application statistics. Use the
+exact authoritative ledger path supplied by workspace instructions or the private
+profile; never substitute an empty new ledger for an existing one. Reconcile it
+with all relevant Gmail history and known portal applications before preparing
+new outreach and again before any authorized send. Search company/legal names,
+brands, domains, recipients and aliases across the user's relevant mailbox
+identities, without role/date limits that could hide an earlier contact. Paginate
+to completion; incomplete history, unavailable Gmail/ledger or ambiguous company
+identity blocks outreach. Independent document editing remains available.
+
+Any prior sent message or portal submission blocks repeat contact with the company
+across sessions, roles, employees, addresses and channels. Delivery failures also
+block it. Do not send follow-ups, corrections, apologies or another CV, or use an
+employer-requested portal continuation, without a new direct user instruction
+explicitly asking to contact this named company again. General permission to
+continue applying does not override the gate. Record the scope of any exception.
+
+Immediately after a send, persist company identity/brands/domains, recipient,
+channel, timestamp with timezone, message/submission ID, outcome and evidence
+reference. Preserve the existing ledger schema and entries; verify readback. For
+timeouts or uncertain results, first inspect sent mail/portal receipts, record
+uncertainty and block another attempt; never retry blindly. A bounced message
+remains a contact. If the ledger cannot be updated, stop further outreach and
+reconcile the external evidence before continuing.
+
+## Tracker storage
+
 Use the user's existing spreadsheet and schema when supplied; never rebuild or
 overwrite it merely to match these defaults. Read metadata, exact tab names,
 headers, bounded cell values/formulas/validation/chips before editing. Preserve
@@ -28,8 +57,9 @@ skill defaults. No need to expose all columns in a narrow summary view.
 An application key combines normalized company/entity and employer role/job ID;
 an initiative has its own company+scope key. Email aliases, redirected ATS links,
 forwarding to another address and employer-requested portal submission are events
-on the same application. Different roles can be separate applications, but flag
-prior company contact. Keep one canonical record; cross-tab movement must not leave
+on the same application when expressly authorized by the user's repeat-contact
+instruction. Different roles can have separate records, but prior company contact
+still blocks new outreach. Keep one canonical record; cross-tab movement must not leave
 another counted row. Do not count mail messages as applications.
 
 Statuses:
@@ -40,9 +70,9 @@ Statuses:
 - Interview: invitation or meeting confirmed; note date/type.
 - Rejected: explicit employer refusal for the current application.
 - Talent pool: no current role, profile retained for future opportunities.
-- Delivery failed: undelivered application with no successful alternative yet.
+- Delivery failed: undelivered application; repeat contact remains blocked.
 - Withdrawn: candidate explicitly stopped this application.
-- No response: candidate's follow-up policy elapsed; not an employer rejection.
+- No response: candidate's waiting threshold elapsed; not an employer rejection.
 
 Represent `Closed` listings and `Not suitable` exclusions separately from employer
 rejections. Acknowledgement of receipt stays Waiting. A profile retained for a
@@ -52,8 +82,9 @@ the user authorizes schema changes.
 
 ## Audit
 
-Use bounded Gmail queries anchored in the tracker companies/roles and dates; page
-results to completion for a claimed full audit. Read relevant message bodies to
+For a scoped status audit, use bounded Gmail queries anchored in the requested
+companies/roles and dates; page results to completion for a claimed full audit.
+These limits must not restrict the company-wide pre-contact gate above. Read bodies to
 interpret decisions, not only snippets. Record sender, message/thread reference
 and timestamp in the user's timezone. Exclude unrelated school/retail applications
 when the audit scope is development jobs. Respect multiple mailbox identities.
@@ -72,6 +103,7 @@ verified new vacancies separately from proposals and applications.
 
 Waiting-age summaries use the current local date and verified sent dates. Handle
 Sheets serial dates and locale strings deliberately. Missing/ambiguous dates are
-unknown, not zero age. Silence is not rejection. Suggest a follow-up according to
-the user's policy and employer's stated timeline; do not send follow-ups or close
-applications without the applicable authorization.
+unknown, not zero age. Silence is not rejection. Report waiting age and employer
+timelines; do not prepare or send a follow-up unless the user directly requests
+repeat contact with that specific company. Do not close applications without
+applicable authorization.

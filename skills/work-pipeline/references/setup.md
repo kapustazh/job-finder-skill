@@ -6,6 +6,13 @@ missing questions: target roles, hours, remote/countries, contract restrictions,
 salary basis, start date, and where to save. Distinguish certified language levels
 from self-assessment and practical training from university enrollment.
 
+For an editing-only request, use [editing.md](editing.md) and skip search onboarding.
+Extract document language, target audience, edit depth and template preferences
+from the request; no full profile is required. Store reusable editing preferences
+only when the user wants persistence. Before new outreach, locate the authoritative
+contact ledger from workspace instructions or the private profile and identify
+all relevant mailbox identities. Unavailable history blocks outreach, not editing.
+
 Offer Google Drive as the default storage for this package, with local or chat-only
 alternatives. Use the user's existing folder/table when provided. Otherwise obtain
 authorization to create a private workspace and tracker. Save a filled copy of
