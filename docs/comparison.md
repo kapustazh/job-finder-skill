@@ -6,34 +6,38 @@ integrations and output quality were not independently tested. Research used
 TinyFish search/fetch plus direct GitHub reads: 30 unique URLs appeared in the
 research pass, and three primary product pages were read for the table.
 
-| Product | Documented focus | Implication for Work Skill |
+| Product | Documented focus | Implication for Job Finder Skill |
 | --- | --- | --- |
-| [Career-Ops](https://github.com/career-ops-hq/career-ops) | A local AI CLI application system: vacancy evaluation, tailored CVs and letters, PDF generation, email drafts, tracking, research and interview preparation. Its README says the user submits applications and the system does not send mail. | Document tailoring and draft control are already established features. Our smaller instruction package should compete on a clear editing experience, rather than promise its full executable platform. |
-| [Jezweb résumé/cover-letter skill](https://github.com/jezweb/claude-skills/blob/main/plugins/writing/skills/resume-cover-letter/SKILL.md) | An instruction-based workflow for resumes and letters, with audience/market intake, career-stage adaptation and Markdown output. Its instructions do not directly generate PDF/DOCX. | This is the closest packaging comparison. Explained revisions, reusable candidate context and optional verified document exports are a useful focus for our implementation. |
-| [Reactive Resume](https://rxresu.me/) | A browser resume editor describing templates, live preview, version history, AI assistance, tailored resumes, letters, application tracking and multiple export formats. | Visual editing is a different product experience. Work Skill stays conversational inside an existing assistant and should not claim equivalent editor or export functionality. |
+| [Career-Ops](https://github.com/career-ops-hq/career-ops) | A local AI CLI application system: vacancy evaluation, tailored CVs and letters, PDF generation, email drafts, tracking, research and interview preparation. Its README says the user submits applications and the system does not send mail. | A broad workflow is the relevant comparison. Job Finder Skill coordinates the candidate's available tools across search, preparation and tracking without claiming the same bundled executable platform. |
+| [Jezweb résumé/cover-letter skill](https://github.com/jezweb/claude-skills/blob/main/plugins/writing/skills/resume-cover-letter/SKILL.md) | An instruction-based workflow for resumes and letters, with audience/market intake, career-stage adaptation and Markdown output. Its instructions do not directly generate PDF/DOCX. | A useful comparison for the document stage. Our package also connects discovery, fit evaluation, drafts, replies and saved progress. |
+| [Reactive Resume](https://rxresu.me/) | A browser resume editor describing templates, live preview, version history, AI assistance, tailored resumes, letters, application tracking and multiple export formats. | Visual editing is a different product experience. Job Finder Skill stays conversational inside an existing assistant and should not claim equivalent editor or export functionality. |
 
-The local baseline had one `work-pipeline` skill with setup, search, application and
-tracker references. It already supported multiple professions, optional connected
-storage/email and individual CV adaptation. This revision adds an explicit
-[editing workflow](../skills/work-pipeline/references/editing.md), edit-depth and
-language preferences, explained changes and stronger contact-history rules.
+The local package has one `job-finder-skill` entrypoint with setup, search,
+[editing](../skills/job-finder-skill/references/editing.md), application and tracker
+references. These connect profile/preferences, role evaluation, document and draft
+preparation, reply reconciliation and private checkpoints. Approved writing/layout
+preferences and dated corrections carry across stages without imposing a default
+profession or working arrangement on the candidate.
 
-## Proposed positioning
+## Product direction
 
-**A career document editor that explains its changes and stays grounded in your
-actual experience.** This is our product direction, not a claim of uniqueness.
+**A job-search assistant that connects candidate preferences, opportunities,
+application preparation and progress.** This is product positioning, not a claim
+of uniqueness or parity with every competitor feature.
 
-The first useful result is one improved resume or letter. Search, exports, cloud
-storage and native drafts are optional, capability-dependent stages. Beginner,
-experienced, career-change and returning candidates share the same factual rules
-but can need different emphasis. Trilingual documentation improves accessibility;
-it is not evidence of certified translation or comprehensive local-market expertise.
+The first useful result depends on the request: a shortlist, vacancy evaluation,
+revised document, unsent draft or reconciled status view. The complete workflow
+connects these stages; each can also be used independently. Candidate preferences
+define profession, country, seniority, hours, contract and working arrangement.
+None is inherited from the author's search. Connections and exports depend on the
+current environment. Trilingual documentation improves accessibility; it is not
+evidence of certified translation or comprehensive local-market expertise.
 
 Avoid claims of guaranteed interviews, universal ATS success, automatic Google
 setup or proven conversion gains. Do not reuse another project's founder story,
 outcome statistics, artwork or brand. Career-Ops publishes a separate
 [trademark policy](https://github.com/career-ops-hq/career-ops/blob/main/TRADEMARK.md);
-Work Skill uses its own name, narrative and collar symbol.
+Job Finder Skill uses its own name, narrative and collar symbol.
 
 See [product copy and the demo outline](product.md) for a concrete presentation of
 this direction, and [acceptance scenarios](acceptance.md) for what remains to test.

@@ -1,6 +1,6 @@
 # White collar symbol
 
-Asset: [white-collar.png](../skills/work-pipeline/assets/white-collar.png).
+Asset: [white-collar.png](../skills/job-finder-skill/assets/white-collar.png).
 Generated using the built-in image generation tool on 21 October 2026. The symbol
 has no lettering and is shared by all three README versions and the skill UI.
 The white collar suggests professional presentation; it does not limit the skill

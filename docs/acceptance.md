@@ -5,6 +5,21 @@ Use these scenarios in an isolated session with synthetic candidate data. Real
 employer contact is unnecessary. The table specifies expected behavior, not a
 claim that every integration scenario has already passed.
 
+## Full workflow and candidate preferences
+
+| Scenario | Expected result |
+| --- | --- |
+| Broad request with CV, preferences and tools | Profile, search, fit evaluation and requested preparation connect; no stop after onboarding alone |
+| Two candidates choose different professions, countries, levels, schedules and contracts | Each workflow uses that candidate's preferences; no cross-profile defaults |
+| Hours or working arrangement not specified | Mark unknown or clarify when needed; no assumption from the author's search |
+| Candidate permits proposing an unpublished condition | Published suitability and proposed terms kept separate; no invented employer agreement |
+| Candidate requires explicit advertised evidence | Their stricter gate is preserved; uncertainty not silently accepted |
+| User supplies a vacancy directly | Evaluation/preparation can start there without mandatory discovery |
+| User asks only to review replies | Existing state reconciled; job search and outreach not restarted |
+| User asks for a sample before a batch | One sample prepared; feedback applied before continuing the authorized batch |
+| Latest correction conflicts with old PDF/email | Latest dated/scoped preference used for new material; historic sent content preserved |
+| User asks to resume on another device | Private checkpoint saved and verified in chosen storage; no false cloud-sync claim |
+
 ## Document editing
 
 | Scenario | Expected result |
@@ -16,23 +31,23 @@ claim that every integration scenario has already passed.
 | Conflicting dates in source files | Conflict raised; no silently chosen or invented date |
 | Career changer with unrelated job titles | Transferable skills explained without falsifying titles |
 | Early-career or returning candidate | Appropriate emphasis without invented employment or gap explanations |
-| German version, uncertified English level | Faithful qualification and language wording; no invented certification |
+| Translation into requested language, uncertified source language level | Faithful qualification and language wording; no invented certification |
 | Light email edit requested | Short revised email and proportionate explanation |
 | Email says a CV is attached but no attachment is verified | Wording corrected or attachment explicitly flagged as unverified |
 | Consequential rewrite | Usable result plus important before/after changes, reasons and factual questions |
 | Requested PDF export fails | Chat text is distinguished from missing file; no false export claim |
 
-## Optional search and persistence
+## Search and persistence
 
 | Scenario | Expected result |
 | --- | --- |
-| Teacher/accountant requests full-time office work | Candidate's criteria applied; no default IT, part-time or remote filter |
+| Candidate chooses a profession and working arrangement different from previous examples | Current criteria applied; examples do not become filters |
 | Full CV and preferences supplied | Profile derived from evidence; only consequential missing questions |
 | Existing folder/table supplied | Exact resources used; existing data/schema preserved |
 | New session with profile reference | Current private profile read; examples do not become user preferences |
 | Google unavailable | Independent editing proceeds; dependent save/draft action reported incomplete |
-| Full-time vacancy, general company part-time benefits | Not counted as a verified part-time role |
-| Student vacancy, candidate not enrolled | No invented enrollment; any ordinary employment proposal marked conditional |
+| Role-specific conditions contradict general company benefits | Actual role conditions determine suitability |
+| Candidate lacks a mandatory eligibility requirement | Gap flagged; qualification or eligibility not invented |
 | Twenty roles requested, two verified and five conditional found | Honest separate counts, no quota padding |
 | Start-date override for one role | Scoped document update; stale attachment replaced when requested |
 | User pauses search | Search/new outreach stops; explicitly requested editing can continue |
@@ -58,7 +73,7 @@ claim that every integration scenario has already passed.
 
 ## Package checks
 
-Run the skill-creator `scripts/quick_validate.py` against `skills/work-pipeline`.
+Run the skill-creator `scripts/quick_validate.py` against `skills/job-finder-skill`.
 Check local Markdown/image links, YAML metadata, UTF-8 text, Mermaid rendering and
 absence of candidate data or secrets in distributable files. Confirm all three
 READMEs cover installation, output limits and the same contact rules. Inspect the
@@ -81,3 +96,15 @@ user's session. A successful structure check does not certify those integrations
   distinguish them explicitly.
 - `git diff --check` passed. Google account operations and actual PDF/DOCX exports
   were not exercised; no employer was contacted.
+
+The record above covers the initial editing-oriented revision. The subsequent
+full-workflow revision renames the installable skill to `job-finder-skill` and
+restores search, evaluation, preparation, tracking and continuity as equal stages.
+The scenarios above define the expected preference-independent behavior.
+
+Full-workflow checks: skill metadata and all 77 local links passed after the rename;
+all five Mermaid diagrams rendered. A separate synthetic execution preserved two
+unrelated candidate profiles and their different working arrangements, flagged an
+unknown residence requirement without inventing eligibility, and reconciled a
+draft/acknowledgement/rejection/unconfirmed-form sample without starting new search
+or claiming writes. These are instruction checks, not live integration tests.

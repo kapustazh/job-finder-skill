@@ -24,7 +24,7 @@ Approved template and source version: unknown
 Candidate context (early career / experienced / career change / return): optional
 
 ## Search preferences
-Roles and primary stack: unknown
+Target roles and relevant professional skills: unknown
 Seniority: unknown
 Countries and permitted hiring locations: unknown
 Weekly hours (preferred and hard limits): unknown
@@ -34,8 +34,18 @@ Salary target (currency, gross/net, hourly/monthly/annual, hours basis): unknown
 Start date and flexibility: unknown
 Hard exclusions: unknown
 Nice-to-have preferences: unknown
-Student-role leads may receive ordinary part-time proposals: ask user
+Alternative roles or proposed exceptions: only when user permits; record scope
 Search target and batch size: ask user
+
+## Application style and review
+Approved CV layout and sections to preserve: unknown
+Preferred email tone, length and example references: unknown
+Cover letter placement (email body / separate file / employer-required format): per request
+CV attachment requirements and preferred filenames: unknown
+Portfolio / project link labels and order: unknown
+Conditions to mention in subject/body versus use only for screening: unknown
+Sample draft before a batch: user choice
+Required personal fields the candidate declines to disclose: unknown
 
 ## Storage and capabilities
 Storage mode (Google Drive / local / chat): unknown
@@ -58,6 +68,13 @@ Repeat company contact: blocked, including bounced messages, unless directly req
 Waiting-age review threshold: user choice; not a rejection or follow-up authorization
 Search state: not started
 Scheduling: none unless explicitly configured
+
+## Search checkpoint
+Current stage and last completed action: not started
+Saved shortlist, document versions and draft references: unknown
+Pending employer replies and user review items: unknown
+Next action and unresolved dependencies: unknown
+Last verified/saved date and evidence references: unknown
 
 ## Corrections and scoped overrides
 Record date, fact/preference, source and scope. Vacancy-specific overrides do not

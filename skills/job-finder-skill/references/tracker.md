@@ -39,7 +39,7 @@ them back; use installed Google Sheets guidance for visual verification.
 
 When authorized to create a new tracker use these logical tabs (names can be localized):
 - Vacancies: actual advertised jobs and applications.
-- Initiatives: unsolicited part-time proposals to companies.
+- Initiatives: candidate-authorized unsolicited approaches to companies.
 - Check conditions: missing remote/country/hours/contract evidence.
 - Excluded: reason, source and date, including closed listings and user decisions.
 - Statistics: unique submissions, outcomes, prepared drafts and verified leads.
@@ -86,8 +86,9 @@ For a scoped status audit, use bounded Gmail queries anchored in the requested
 companies/roles and dates; page results to completion for a claimed full audit.
 These limits must not restrict the company-wide pre-contact gate above. Read bodies to
 interpret decisions, not only snippets. Record sender, message/thread reference
-and timestamp in the user's timezone. Exclude unrelated school/retail applications
-when the audit scope is development jobs. Respect multiple mailbox identities.
+and timestamp in the user's timezone. Follow the user's requested scope for a
+status audit without narrowing the company-wide contact check. Respect multiple
+mailbox identities.
 
 Reconcile sent mail, draft-only mail, receipts, bounced mail, requests for action,
 explicit rejections, interviews and user-confirmed website submissions. If evidence
@@ -107,3 +108,19 @@ unknown, not zero age. Silence is not rejection. Report waiting age and employer
 timelines; do not prepare or send a follow-up unless the user directly requests
 repeat contact with that specific company. Do not close applications without
 applicable authorization.
+
+## Review queue and next actions
+
+Give the candidate a compact view of suitable unsent leads, documents/drafts needing
+review, verified submissions, replies needing action and conditional/excluded roles.
+Keep detailed evidence in the source records rather than expanding every summary
+row. If old tabs duplicate the same companies, preserve source history and reconcile
+canonical records before calculating statistics; do not clear history to simplify
+the view. Separate submission counts, company counts and researched leads.
+
+For each actionable reply, show the employer request, evidence reference, relevant
+date and next decision. Reading/classifying a reply or preparing private notes does
+not authorize another outgoing message. Flag the repeat-contact restriction when
+a response or portal continuation would require a company-specific user instruction.
+If asked to organize rejection mail, verify explicit refusals before applying the
+requested labels; do not turn receipts, talent-pool notices or silence into rejection.

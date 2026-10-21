@@ -1,60 +1,65 @@
-# Work Skill: product story and demo
+# Job Finder Skill: product story and demo
 
 ## English product copy
 
-**Make your experience clear. Make every application your own.**
+**Find jobs. Prepare applications. Keep track.**
 
-You should not have to start from a blank page every time you apply. Bring the CV,
-cover letter or email you already have. Work Skill helps you decide what to keep,
-what to clarify and how to say it for the role you want.
+Your job search has many moving parts: the experience you bring, the work you want,
+the opportunities you find, the documents you prepare and the replies you receive.
+Job Finder Skill keeps those parts connected inside your AI assistant.
 
-Review the revised document alongside the important changes. See which facts need
-confirmation. Ask for a different tone or language without turning your experience
-into something it never was. Start with a single edit, then add job discovery,
-private storage and application tracking when you need them.
+Bring your CV and preferences. Find opportunities that fit, understand the
+requirements and prepare the application materials you need. Review the CV, letter,
+email draft or form before any submission. Keep actual submissions, responses and
+pending decisions together, then continue from that context in a later session.
 
-One document. Clear changes. Your decision.
+You define the target role and conditions. Start with the complete search or just
+the task in front of you: evaluate a vacancy, improve a document, prepare a draft,
+reconcile the tracker or review an employer reply.
 
-## Audience and first useful result
+## Candidate-controlled scope
 
-| Candidate | Starting request | Visible result |
-| --- | --- | --- |
-| First job | Improve a CV with education and projects | Clear evidence without invented employment |
-| Experienced professional | Tailor existing experience to one role | Relevant scope and outcomes, supported by sources |
-| Career changer | Explain transferable experience | A coherent transition with real titles and dates |
-| Returning candidate | Improve structure after a career gap | Clear dates and the candidate's chosen explanation |
-| Applying across languages | Rewrite in English or German | Faithful wording, with qualification uncertainty identified |
+The product does not prescribe profession, country, experience level, working hours,
+contract, working arrangement or application language. Those values come from the
+candidate. Missing preferences remain unknown. Past examples and the author's
+personal search are not defaults for another user.
 
-The white collar is a visual metaphor for presenting yourself professionally, not
-an eligibility restriction. Teaching, care, trades, administration and technical
-roles use the same workflow; requirements come from the candidate and vacancy.
+The private profile keeps facts and preferences separate, including approved
+document layout, letter style, attachments and the scope of each correction. The
+checkpoint preserves progress and next actions. See [interaction examples](workflow.md).
+
+The collar symbol represents presenting yourself professionally. It is a brand
+choice; the skill's scope is defined by candidate preferences.
 
 ## Commercial packaging proposal
 
-The current deliverable is an MIT-licensed instruction skill and template, not a
-hosted subscription service. A concrete paid offer could bundle installation help,
-candidate-profile setup, a guided resume/letter editing session and a handover of
-editable documents. State exactly which services are included and which connected
-tools the customer supplies. Pricing and demand have not been validated.
+The deliverable is an MIT-licensed instruction skill, a profile template and
+documentation. A paid service could cover setup of the candidate's own connections,
+profile and storage, a guided search/application workflow, and handover of private
+documents and progress records. Specify supported tools, included work and any
+limits. Pricing and customer demand have not been validated.
 
-Preserve the MIT notice when distributing the package. Do not market public skill
-text as exclusive technology, or imply that payment buys employer access, hiring
-outcomes or third-party subscriptions. Use independently created examples and
-obtain permission before showing real candidate material or testimonials.
+Preserve the MIT notice when distributing the package. Use your own brand and
+examples. Do not claim exclusive ownership of public skill instructions, guaranteed
+hiring outcomes or included third-party subscriptions. Obtain permission before
+showing real candidate material or testimonials.
 
 ## Short video outline
 
-This is a proposed demo, not a reconstruction of the user's video; that video has
-not yet been supplied.
+This outline uses synthetic data. It is not a reconstruction of the user's video,
+which has not been supplied.
 
-1. Show the collar symbol and the English headline.
-2. Open a clearly fictional CV with one vague experience bullet and an existing
-   letter. Ask for a clearer English version aimed at a supplied role.
-3. Show the revised text and a short before/after explanation. Highlight an
-   unsupported metric being omitted and raised as a question.
-4. Request a German version. Show that dates and qualifications remain faithful.
-5. Reveal the pipeline: editing first, search/storage/drafts optional. Demonstrate
-   the contact-history gate using synthetic records, without real outreach.
-6. Close on the editable result and a prompt to try one document.
+1. Show the collar symbol and headline, then a candidate supplying their own CV and
+   search preferences. Do not imply a fixed profession or employment model.
+2. Show a sourced shortlist and a fit explanation, including one unresolved
+   condition. Distinguish advertised requirements from candidate evidence.
+3. Select a role, demonstrate the contact-history check and adapt the approved CV
+   layout. Show a concise letter and an important edit explanation.
+4. Prepare an unsent email draft with a verified file attachment or an unsubmitted
+   form. Show the user's review stage and actual action permissions.
+5. Open the compact tracker: prepared items, actual submissions, employer replies
+   and next actions, with no duplicate applications.
+6. Save a private checkpoint and resume from it in a fresh session.
 
-The README is the product's new public narrative. Existing Git history is retained.
+The README describes this complete workflow. It does not promise that unavailable
+connections, live search, document exports or background scheduling work without setup.

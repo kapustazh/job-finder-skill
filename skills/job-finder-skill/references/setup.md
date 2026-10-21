@@ -1,7 +1,9 @@
 # Onboarding and persistence
 
-The user supplies a full CV and preferences in chat or files. Extract the profile;
-do not make them manually complete a configuration file. Group only consequential
+Start with the CV and preferences the user provides in chat or files. Extract the
+profile; do not make them manually complete a configuration file. Enough search
+criteria can support vacancy discovery before a full CV is available; candidate
+experience claims still require evidence. Group only consequential
 missing questions: target roles, hours, remote/countries, contract restrictions,
 salary basis, start date, and where to save. Distinguish certified language levels
 from self-assessment and practical training from university enrollment.
@@ -13,13 +15,21 @@ only when the user wants persistence. Before new outreach, locate the authoritat
 contact ledger from workspace instructions or the private profile and identify
 all relevant mailbox identities. Unavailable history blocks outreach, not editing.
 
-Offer Google Drive as the default storage for this package, with local or chat-only
-alternatives. Use the user's existing folder/table when provided. Otherwise obtain
+Use the candidate's chosen storage and available connections, such as Google Drive,
+a local folder or chat-only output. Use their existing folder/table when provided. Otherwise obtain
 authorization to create a private workspace and tracker. Save a filled copy of
 [WORK_PROFILE.template.md](../assets/WORK_PROFILE.template.md) as a private document
 or file, not inside the public skill. Confirm extracted facts and unresolved fields
 before using them in outward-facing applications. No password/token belongs in a
 profile, skill, Git repository or chat message.
+
+For a broad job-search request, establish the current stage and existing progress:
+known leads, earlier applications, prepared documents and replies needing attention.
+Proceed with requested independent work once the necessary criteria are clear.
+Do not stop at profile setup when the user also asked to find jobs or prepare
+applications. Explain any capability or contact-history block at the affected stage
+and continue the parts that remain possible. Read [search.md](search.md),
+[applications.md](applications.md) or [tracker.md](tracker.md) as the task requires.
 
 ## Capability preflight
 
@@ -42,7 +52,7 @@ back to a different person's account or unsupported browser automation.
 
 Suggested Drive folder: Job Search; profile, original CV, templates, applications
 and research log inside it, plus the tracker from [tracker.md](tracker.md). Names
-are defaults, not mandatory. Keep native Google Sheets for tracking. CV/cover-letter
+are defaults, not mandatory. When Sheets is chosen, keep the native spreadsheet. CV/cover-letter
 artifacts can be PDF/DOCX stored as files; a generated local file must be uploaded
 if Drive is selected. Read back file metadata and verify the intended folder.
 
@@ -54,3 +64,18 @@ At a later session resolve the profile by saved reference or a narrowly scoped
 search in the user's folder. If multiple candidate profiles/accounts exist, ask
 which one. Read current preferences; timestamps and user corrections determine
 which value is current, not previous generated letters.
+
+## Resume on another session or device
+
+When the user requests a handoff, save a concise private checkpoint alongside the
+profile: current goals and stage, latest dated/scoped corrections, verified source
+CV and template references, shortlist/ exclusions, draft and tracker references,
+pending replies, completed actions and next steps. Keep contact-ledger location and
+send restrictions explicit. Include unresolved uncertainty instead of silently
+choosing between conflicting records. Do not copy whole conversations or credentials
+into the public skill. Use the candidate's selected storage and verify the save.
+
+Provide the profile/checkpoint reference so the next session can read it. Do not
+promise automatic synchronization where only local files or chat are available.
+On return, read that checkpoint and reconcile current external state only where
+needed; do not replay completed submissions or repeat unchanged research batches.
