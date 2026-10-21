@@ -15,11 +15,14 @@ available without mailbox access. Do not infer permission from an employer reque
 Adapt emphasis, order and wording, never facts. Attribute team projects and the
 candidate's contribution precisely. Preserve certified language levels. Do not
 invent university enrollment, completed degrees, professional years, tools or
-awards. Keep salary currency, gross/net, period and hours basis explicit. For
-part-time prorating use the employer's full-time hours or disclose the assumption.
+awards. Keep salary currency, gross/net, period and hours basis explicit. When
+prorating compensation, use the employer's actual hours basis or disclose the assumption.
 Read current start date and any role-specific override before every generation.
 
 Use supplied approved CV/cover-letter templates, otherwise a clean readable layout.
+Follow the saved choice of cover letter in the email body or as a separate file;
+the employer's required format also matters. Do not generate extra attachment
+types for every application merely because a previous employer requested them.
 Use vacancy language or the user's choice. Keep letters concise with relevant
 project evidence and motivation for this employer. Optional conditions belong in
 a short coherent paragraph, not a long disclaimer. Put only required/relevant
@@ -47,6 +50,11 @@ names and sizes; avoid exposing attachment bytes. Update an existing draft rathe
 than creating duplicates. Persist draft URL/ID under `Preparing`, with no sent date.
 If the user sends it later, find the actual sent message before changing status.
 
+A storage link does not replace an actual CV attachment when the candidate or
+employer requires the file. After document corrections, replace the stale native
+draft attachment and read it back; changing the local source alone is insufficient.
+Preserve the approved tone and link formatting in the draft, not just in chat.
+
 ## Forms
 
 Inspect the live form before filling. Fill factual data and agreed preferences,
@@ -56,6 +64,10 @@ date after changes. A local PDF edit does not update an already uploaded attachm
 remove/replace the stale upload and verify it. Preserve user edits and explicit
 do-not-send instructions. Leave unsupported questions for the user rather than
 fabricating answers. Follow the client's consent/submission permissions.
+
+If a mandatory personal field is unknown or the candidate declines to disclose it,
+stop that form and report the exact missing requirement. Do not invent an address,
+birth date, referral or consent, or create a portal account without authorization.
 
 For send/submission expressly authorized by the user, check company-wide history
 immediately before final action and verify sent-mail or a genuine confirmation.

@@ -1,80 +1,71 @@
-# Pipeline and module map
+# Job-search pipeline and module map
 
-The package contains one installable skill, `work-pipeline`. Its references are
-task-specific instructions, not separate services or autonomous agents. Mermaid
-renders these diagrams directly on GitHub; no diagram server is required.
+`job-finder-skill` is one installable skill covering the complete search and each
+individual stage. Candidate preferences determine the target roles and criteria;
+the pipeline does not prescribe a profession, country, schedule or contract.
 
-[Download the complete diagram as SVG](pipeline.svg). The Markdown diagrams below
-are the editable source. Regenerate the SVG after changing the current workflow.
+[Download the workflow as SVG](pipeline.svg). Mermaid diagrams below are the
+editable source; regenerate the export after changing the workflow.
 
-## Starting point
-
-Before this revision, the project already supported a broad application workflow:
+## Complete workflow
 
 ```mermaid
 flowchart LR
-    A[CV and preferences] --> B[Reusable private profile]
-    B --> C[Find and verify jobs]
-    C --> D[Tailor CV and cover letter]
-    D --> E[Email draft or prepared form]
-    E --> F[Track applications and replies]
+    A[CV, preferences and saved context] --> B[Find and verify vacancies]
+    B --> C[Compare role and candidate evidence]
+    C --> D[Shortlist and explain conditions]
+    D --> E[Check company contact history]
+    E --> F[Tailor documents and prepare drafts]
+    F --> G[User review and controlled submission]
+    G --> H[Reconcile tracker and employer replies]
+    H --> I[Save progress and next actions]
+    I --> A
 ```
 
-Single-vacancy adaptation was already possible without every stage. The revision
-makes document editing an explicit first-class entry, adds explained changes and
-translation guidance, and strengthens company-wide contact protection.
+A user can enter with a vacancy, an existing CV/letter, a draft, a request to audit
+replies or a saved checkpoint. Start at that stage. Independent editing and
+evaluation do not require new outreach; preparing new company contact does.
 
-## Current workflow
+## Contact and review decisions
 
 ```mermaid
 flowchart TD
-    A[User request and source material] --> B{Requested task}
-    B -->|Edit an existing document| C[Read source facts and editing brief]
-    B -->|Find work| S[Read profile and verify live vacancies]
-    B -->|Prepare new outreach| G{Ledger and Gmail history complete?}
-    S --> V[Relevant verified or conditional leads]
-    V -->|CV revision only| C
-    V -->|New outreach requested| G
-    G -->|No or uncertain| X[Stop outreach; independent editing remains available]
-    G -->|Yes| H{Prior contact with this company?}
-    H -->|No| C
-    H -->|Yes| R{User directly requested repeat contact with this company?}
-    R -->|No| X
-    R -->|Yes| C
-    C --> D[Edit, tailor or translate without inventing facts]
-    D --> E[Revised text, important changes and open questions]
-    E --> U[User review]
-    U -->|Revise| D
-    U -->|Text only| T[Return usable document]
-    U -->|File requested| F[Export, render and inspect PDF or DOCX]
-    F --> P[Save to selected private storage and verify]
-    U -->|Native draft requested| J[Recheck history gate; create or update unsent draft]
-    J --> K[Verify recipient, body and actual attachments]
-    K --> L[Preparing status; no sent date]
-    K -->|Send explicitly authorized| Q[Recheck company history immediately before action]
-    Q -->|Blocked or unclear| X
-    Q -->|Allowed| M[Send or submit and inspect external evidence]
-    M --> N[Immediately update contact ledger and verify readback]
-    N --> O[Reconcile application tracker and report actual outcome]
+    A[New outreach requested] --> B{Ledger and relevant mail history complete?}
+    B -->|No or uncertain| X[Stop outreach; continue independent work]
+    B -->|Yes| C{Prior company contact?}
+    C -->|No| D[Prepare requested documents and unsent draft or form]
+    C -->|Yes| E{New explicit request to contact this company again?}
+    E -->|No| X
+    E -->|Yes| D
+    D --> F[Verify actual files, attachments and draft or form]
+    F --> G[User review]
+    G -->|Changes requested| D
+    G -->|Draft or prepare only| H[Keep Preparing; no sent date]
+    G -->|Send explicitly authorized| I[Recheck contact history immediately before action]
+    I -->|Blocked or uncertain| X
+    I -->|Allowed| J[Send or submit; inspect external evidence]
+    J --> K[Immediately log contact and verify ledger write]
+    K --> L[Reconcile status and save checkpoint]
 ```
 
 Any timeout, uncertain result or ledger-write failure stops further outreach until
-sent mail or portal evidence is reconciled. Draft creation is never proof of sending.
-If a user sends a draft themselves, later reconciliation records the actual sent
-item and updates the ledger before any further outreach is prepared.
+external evidence is reconciled. A bounced message remains prior contact. When a
+user sends the draft themselves, find and log the actual sent item before changing
+status or preparing further outreach. Employer requests do not override contact rules.
 
-## What runs each stage
+## Module responsibilities
 
 | Module | Input → result | Required capabilities |
 | --- | --- | --- |
-| [Setup](../skills/work-pipeline/references/setup.md) | CV/preferences → private profile, when wanted | Chat/files; chosen storage only if saving |
-| [Editing](../skills/work-pipeline/references/editing.md) | Existing document → revision, reasons and factual questions | Chat/files; no search or Google required |
-| [Search](../skills/work-pipeline/references/search.md) | Candidate criteria → evidenced leads | Current web access |
-| [Applications](../skills/work-pipeline/references/applications.md) | Reviewed content → requested files, unsent draft or prepared form | Document tools, email or browser only for requested actions |
-| [Contact gate and tracker](../skills/work-pipeline/references/tracker.md) | Ledger, Gmail history and portal records → contact eligibility and reconciled outcomes | Authoritative ledger and Gmail for outreach; chosen tracker for tracking |
+| [Setup and continuity](../skills/job-finder-skill/references/setup.md) | Candidate material, preferences and prior progress → private profile/checkpoint | Chat/files; selected storage when saving |
+| [Search and evaluation](../skills/job-finder-skill/references/search.md) | Candidate criteria or supplied vacancy → sourced opportunities and fit/gap explanations | Web access for live verification |
+| [Document editing](../skills/job-finder-skill/references/editing.md) | Source documents and role → tailored/revised text, reasons and factual questions | Chat/files; export tools for requested formats |
+| [Application preparation](../skills/job-finder-skill/references/applications.md) | Reviewed content → actual files, unsent draft or prepared form | Document/email/browser tools as requested; contact-history gate |
+| [Tracking and replies](../skills/job-finder-skill/references/tracker.md) | Sent evidence, replies, ledger and existing records → reconciled status, counts and next actions | Mail/history access and chosen tracker as needed |
 
-The source of candidate facts is the supplied CV, supporting material and explicit
-corrections. The vacancy supplies requirements, never proof of candidate experience.
-The contact ledger determines previous contact; the tracker determines application
-status and statistics. One application can have several events, while any prior
-contact still blocks another outreach without a company-specific instruction.
+Candidate facts come from their material and explicit corrections. The vacancy
+provides requirements. Published terms, candidate proposals and employer agreements
+remain distinct. The contact ledger records prior outreach; the application tracker
+records status and statistics. A private checkpoint connects sessions and devices.
+
+See [practical interaction examples](workflow.md) for the day-to-day experience.

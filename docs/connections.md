@@ -1,8 +1,10 @@
 # Connections and private storage
 
-Independent resume and letter editing uses the supplied text or files. Do not ask
-the candidate to connect an account or complete search onboarding just to edit a
-document. Add a connection only for a requested action that needs it.
+The full workflow uses capabilities for search, documents, application preparation,
+tracking and saved context. Check what is needed for the current request. An
+individual stage can run independently: editing supplied material does not require
+email or a tracker, and reviewing replies does not require starting a new search.
+Add a connection only for the requested actions that need it.
 
 ## Optional capabilities
 
@@ -13,6 +15,8 @@ document. Add a connection only for a requested action that needs it.
 | Find current vacancies or verify company facts | Current web search and page reads |
 | Save documents in Google Drive | The user's own connected Drive read/write/upload tools |
 | Track applications in Google Sheets | The user's own connected Sheets range reads/writes |
+| Review employer replies | Read the relevant messages and current tracker; do not infer permission to reply |
+| Resume on another session/device | Read/write the selected private profile and checkpoint, then verify the save |
 | Prepare new outreach | Authoritative contact ledger, complete relevant Gmail history and known portal records |
 | Create a native unsent email draft | Contact-history gate plus draft/attachment tools |
 | Prepare an application form | Contact-history gate plus browser/form/upload tools |
@@ -38,7 +42,7 @@ passwords or tokens in the profile, repository, generated documents or chat.
 
 Use the candidate's selected private Drive folder, local directory or chat-only
 mode. Record exact private resource URLs/IDs or absolute local paths in their
-`WORK_PROFILE.md`, based on the [profile template](../skills/work-pipeline/assets/WORK_PROFILE.template.md).
+`WORK_PROFILE.md`, based on the [profile template](../skills/job-finder-skill/assets/WORK_PROFILE.template.md).
 Use existing folders/tables when supplied; creating a new workspace must be within
 the user's authorized scope. Do not mix candidate profiles.
 
@@ -60,7 +64,7 @@ Unavailable or uncertain history blocks outreach; independent editing can contin
 Immediately log each authorized send with company, recipient, channel, timestamp
 and message/submission ID, then verify the write. After a timeout inspect sent mail
 or portal evidence before taking further action. See the complete
-[contact and reconciliation rules](../skills/work-pipeline/references/tracker.md).
+[contact and reconciliation rules](../skills/job-finder-skill/references/tracker.md).
 
 ## What the package provides
 

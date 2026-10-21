@@ -52,16 +52,30 @@ clear headings and readable text; preserve an approved template. Do not force a
 one-page limit or promise ATS scores. Include only necessary personal data; do not
 add a photograph, age, marital status or other sensitive fields by default.
 
+When the user has accepted a CV layout, make targeted changes to title, summary,
+relevant skills and project order for the role. Do not redesign the whole document
+or reintroduce removed sections with each application. Preserve deliberate link
+labels, spacing and language-section placement. Check rendered link targets and
+alignment when exporting, as well as the visible text.
+
 For a cover letter, connect motivation, role requirements and two or three
 supported examples when available. Remove generic praise and unsupported company
 claims. Use only verified company details; research only when the task needs it.
 For an application email, provide a subject, concise body and attachment checklist.
 Do not say a file is attached until that attachment has actually been verified.
 
-Use the requested language and regional conventions. In German, preserve accurate
-titles and language levels and use an appropriate salutation. In English, choose
-consistent spelling. In Russian, retain the same factual precision. Other languages
-are possible when the agent can support them; do not claim certified translation.
+Read the candidate's current application-style preferences: tone/length, approved
+examples, cover letter in the body versus a separate file, link labels and which
+conditions belong in outward-facing text. Past sent emails can be style examples,
+but are not authoritative sources for current start dates or preferences. If asked
+to show one sample before a batch, prepare that sample and incorporate the user's
+feedback before continuing the batch. Do not impose one candidate's word count,
+language, personal background or technology choices on other users.
+
+Use the requested language and regional conventions, with appropriate salutations,
+consistent spelling, accurate qualifications and preserved language levels. There
+is no default document language; support depends on the agent's capabilities. Do
+not claim certified translation.
 
 ## Handoff
 

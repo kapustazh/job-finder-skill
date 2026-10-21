@@ -1,0 +1,8 @@
+interface:
+  display_name: "Job Finder Skill"
+  short_description: "Find jobs, tailor applications and track search progress"
+  icon_small: "./assets/white-collar.png"
+  icon_large: "./assets/white-collar.png"
+  default_prompt: "Use $job-finder-skill with my CV and preferences to organize my job search, find suitable roles, prepare applications and track progress. Keep sending under my control."
+policy:
+  allow_implicit_invocation: true
