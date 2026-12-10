@@ -15,6 +15,29 @@ Sie bestimmen Beruf, Erfahrungsniveau, Land, Arbeitszeit, Vertragsart, Arbeitsmo
 und Sprache. Der Skill hat kein vorgegebenes Kandidatenprofil oder Stellenziel.
 Ihre aktuellen Wünsche bestimmen Suche und Unterlagen.
 
+## Im KI-Client installieren
+
+Führen Sie mit Node.js 22.20 oder neuer diesen Befehl im Terminal aus und wählen
+Sie Ihre Clients aus.
+
+```sh
+npx skills add kapustazh/job-finder-skill --skill job-finder-skill
+```
+
+Unterstützt werden unter anderem Codex, Claude Code, Cursor und Gemini CLI.
+Mit `-g` steht der Skill in allen Projekten Ihres Benutzerkontos zur Verfügung.
+Für private Repositories benötigen Sie Zugriff über Git, GitHub CLI oder SSH.
+[Weitere Skills und manuelle Installation](docs/installation.md)
+
+Für die Installation direkt in Codex fügen Sie diese Zeile in einen lokalen Chat ein.
+
+```text
+$skill-installer Installiere https://github.com/kapustazh/job-finder-skill/tree/main/skills/job-finder-skill im Ordner .agents/skills meines Benutzerprofils.
+```
+
+Wählen Sie nach der Installation `job-finder-skill` in Ihrem Client aus. In
+Codex rufen Sie ihn mit `$job-finder-skill` auf.
+
 ## Was der Skill übernimmt
 
 | Schritt | Ergebnis |
@@ -34,13 +57,8 @@ neuen Kontaktaufnahme wird die Kontakthistorie geprüft.
 
 ## Erste Schritte
 
-1. Laden Sie das Repository herunter oder klonen Sie es. Kopieren Sie den gesamten
-   Ordner `skills/job-finder-skill` nach `~/.agents/skills/` (unter Windows
-   `.agents/skills/` in Ihrem Benutzerprofil). Dort sollte `job-finder-skill/SKILL.md` liegen.
-2. Öffnen Sie eine Codex-Sitzung und wählen Sie `$job-finder-skill`. Falls der Skill
-   fehlt, starten Sie Codex neu. Ersetzen Sie beim Update die bisherige Kopie.
-3. Probieren Sie die [Beispielstelle und den Beispiel-Lebenslauf](docs/workflow.md#try-it-with-sample-data)
-   aus, bevor Sie eigene Daten hinzufügen oder Konten verbinden.
+Probieren Sie die [Beispielstelle und den Beispiel-Lebenslauf](docs/workflow.md#try-it-with-sample-data)
+aus, bevor Sie eigene Daten hinzufügen oder Konten verbinden.
 
 Für Ihre eigene Suche fügen Sie Ihren Lebenslauf und Ihre Wünsche hinzu.
 

@@ -15,6 +15,28 @@ You choose the profession, role level, location, hours, contract type, work
 arrangement and language. The skill has no default candidate or target job.
 Your latest preferences determine what it searches for and prepares.
 
+## Install for your AI client
+
+With Node.js 22.20 or newer, run this in a terminal and select your clients.
+
+```sh
+npx skills add kapustazh/job-finder-skill --skill job-finder-skill
+```
+
+Choose Codex, Claude Code, Cursor, Gemini CLI or another supported client.
+Add `-g` to install for your user account across projects. For a private repository,
+use GitHub access configured through Git, GitHub CLI or SSH.
+[Installation for other skills and manual setup](docs/installation.md)
+
+For installation from a local Codex chat, paste this line.
+
+```text
+$skill-installer Install https://github.com/kapustazh/job-finder-skill/tree/main/skills/job-finder-skill in my user .agents/skills directory.
+```
+
+When installation finishes, open `job-finder-skill` in your client. In Codex,
+select `$job-finder-skill`.
+
 ## What it does
 
 | Stage | Result |
@@ -33,13 +55,8 @@ use your selected connections. New outreach requires a contact-history check.
 
 ## Getting started
 
-1. Download or clone this repository. Copy the entire `skills/job-finder-skill`
-   folder into `~/.agents/skills/` (`.agents/skills/` under your Windows user
-   profile). The resulting folder should contain `job-finder-skill/SKILL.md`.
-2. Open a Codex session and select `$job-finder-skill`. If it does not appear,
-   restart Codex. When upgrading, replace the older copy so Codex finds one version.
-3. Try the [sample vacancy and CV](docs/workflow.md#try-it-with-sample-data)
-   before adding your own data or connecting accounts.
+Try the [sample vacancy and CV](docs/workflow.md#try-it-with-sample-data)
+before adding your own data or connecting accounts.
 
 For your own search, attach your CV, state your preferences and use this prompt.
 
