@@ -80,4 +80,9 @@ personal data in your private storage. The skill does not guarantee hiring outco
 - [Acceptance scenarios and check records](docs/acceptance.md)
 - [Logo files](docs/brand.md)
 
+## Support the project
+
+If this skill helped with your job search and you’d like to support my work, you
+can [sponsor me on GitHub](https://github.com/sponsors/kapustazh).
+
 [MIT](LICENSE). Commercial distribution is permitted under the license.
