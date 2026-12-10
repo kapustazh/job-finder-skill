@@ -79,7 +79,7 @@ claim that every integration scenario has already passed.
 
 Run the skill-creator `scripts/quick_validate.py` against `skills/job-finder-skill`.
 Check local Markdown/image links, YAML metadata, UTF-8 text, Mermaid rendering and
-absence of candidate data or secrets in distributable files. Confirm all three
+absence of candidate data or secrets in distributable files. Confirm all localized
 READMEs cover installation, output limits and the same contact rules. Inspect the
 logo on light/dark backgrounds and verify the image remains in the installed skill.
 
@@ -112,3 +112,10 @@ unrelated candidate profiles and their different working arrangements, flagged a
 unknown residence requirement without inventing eligibility, and reconciled a
 draft/acknowledgement/rejection/unconfirmed-form sample without starting new search
 or claiming writes. These are instruction checks, not live integration tests.
+
+## Language check — 10 December 2026
+
+Four isolated Codex sessions evaluated the same fictional vacancy in Ukrainian,
+Simplified Chinese, Modern Standard Arabic and Brazilian Portuguese. Each
+flagged remote-work eligibility from Spain as unresolved and returned a German
+CV summary based on the supplied experience. The checks used pasted text only.

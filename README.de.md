@@ -4,7 +4,7 @@
 
 **Stellen finden. Bewerbungen vorbereiten. Den Überblick behalten.**
 
-[English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md)
+[English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Українська](README.uk.md)
 
 Ein Skill für die Jobsuche, der Profil, Stellen, Bewerbungsunterlagen, E-Mail-Entwürfe
 und Fortschritt in Ihrem KI-Assistenten verbindet. Bringen Sie Ihren Lebenslauf und
@@ -62,9 +62,8 @@ Weitere Aufgaben:
 - „Bereinige doppelte Einträge und zeige eine kompakte Prüfliste.“
 - „Speichere den Kontext, damit ich auf einem anderen Gerät fortsetzen kann.“
 
-Arbeitszeit, Beruf, Land und Dokumentensprache folgen Ihrem Auftrag, nicht diesen
-Beispielen. Die Dokumentation ist auf Englisch, Russisch und Deutsch verfügbar;
-die Sprache der Bewerbungsunterlagen bestimmen Sie.
+Ihre Angaben bestimmen Arbeitszeit, Beruf und Land. Die Sprache für das Gespräch
+und die Sprache der Bewerbungsunterlagen können Sie getrennt wählen.
 
 ## Der Ablauf
 

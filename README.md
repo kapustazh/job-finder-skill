@@ -4,7 +4,7 @@
 
 **Find jobs. Prepare applications. Keep track.**
 
-[English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md)
+[English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Українська](README.uk.md)
 
 A job-search skill that brings your profile, vacancies, application documents,
 email drafts and progress into one workflow inside your AI assistant. Bring your
@@ -61,9 +61,8 @@ You can also ask:
 - "Clean up duplicate records and give me a compact review queue."
 - "Save my current context so I can continue on another device."
 
-Working hours, profession, country and document language come from your request,
-never from these examples. Documentation is available in English, Russian and German;
-application materials follow your chosen language.
+Your request determines working hours, profession and country. You can choose
+different languages for the conversation and application materials.
 
 ## The workflow
 
