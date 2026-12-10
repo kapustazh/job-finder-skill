@@ -2,18 +2,16 @@
 
 # Job Finder Skill
 
-**Stellen finden. Bewerbungen vorbereiten. Den Überblick behalten.**
+**Stelle finden. Lebenslauf anpassen. Bewerben, wenn Sie bereit sind.**
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Українська](README.uk.md)
 
-Ein Skill für die Jobsuche, der Profil, Stellen, Bewerbungsunterlagen, E-Mail-Entwürfe
-und Fortschritt in Ihrem KI-Assistenten verbindet. Bringen Sie Ihren Lebenslauf und
-Ihre Wünsche mit oder beginnen Sie mit einer Stellenanzeige, einem Entwurf oder
-Arbeitgeberantworten. Setzen Sie an der passenden Stelle mit Ihrem Kontext fort.
+Geben Sie Ihrem KI-Assistenten eine Stellenanzeige und Ihren Lebenslauf. Job
+Finder Skill zeigt, welche Anforderungen Ihre Erfahrung abdeckt, was offen
+bleibt und wie Sie Ihre Bewerbung darauf zuschneiden. Sie entscheiden, was
+versendet wird.
 
-Sie bestimmen Beruf, Erfahrungsniveau, Land, Arbeitszeit, Vertragsart, Arbeitsmodell
-und Sprache. Der Skill hat kein vorgegebenes Kandidatenprofil oder Stellenziel.
-Ihre aktuellen Wünsche bestimmen Suche und Unterlagen.
+<p align="center"><img src="docs/job-search-loop-figma.png" width="520" alt="Jobsuche im Kreislauf. Stelle finden, Lebenslauf anpassen, bewerben und wieder von vorn."></p>
 
 ## Im KI-Client installieren
 
@@ -38,69 +36,25 @@ $skill-installer Installiere https://github.com/kapustazh/job-finder-skill/tree/
 Wählen Sie nach der Installation `job-finder-skill` in Ihrem Client aus. In
 Codex rufen Sie ihn mit `$job-finder-skill` auf.
 
-## Was der Skill übernimmt
+## An einer Stelle ausprobieren
 
-| Schritt | Ergebnis |
-| --- | --- |
-| Profil verstehen | Belegte Fakten, Wünsche, Ausschlüsse und aktuelle Ziele |
-| Stellen finden | Aktuelle Angebote, anhand Ihrer Kriterien geprüft und mit Quellen versehen |
-| Eine Stelle bewerten | Anforderungen im Vergleich zu Ihrer Erfahrung, mit Lücken und offenen Bedingungen |
-| Unterlagen erstellen | Angepasster Lebenslauf, Anschreiben und E-Mail mit erklärten Änderungen |
-| Bewerbung vorbereiten | Benötigte Dateien, ein ungesendeter E-Mail-Entwurf oder ein ausgefülltes Formular |
-| Fortschritt verfolgen | Bestätigte Bewerbungen, Prüfliste, Antworten, Ergebnisse und nächste Schritte |
-| Später fortsetzen | Privates Profil und gespeicherter Stand für eine andere Sitzung oder ein anderes Gerät |
+Eine Remote-Stelle bietet 24–30 Wochenstunden und verlangt Erfahrung mit
+Lieferantenterminen und Tabellenberichten. Der Skill kann Ihren Lebenslauf damit
+abgleichen und darauf hinweisen, dass das zulässige Arbeitsland noch offen ist.
 
-Nutzen Sie den gesamten Ablauf oder einzelne Schritte. Dokumentbearbeitung benötigt
-keine E-Mail-Verbindung oder Tabelle. Aktuelle Suche benötigt Webzugriff; Ablage,
-native Entwürfe und Übersicht verwenden Ihre gewählten Verbindungen. Vor einer
-neuen Kontaktaufnahme wird die Kontakthistorie geprüft.
+[Stelle und Lebenslauf aus dem Beispiel ausprobieren](docs/workflow.md#try-it-with-sample-data). Das geht im Chat ohne Kontoverknüpfung.
 
-## Erste Schritte
+## Was der Skill außerdem kann
 
-Probieren Sie die [Beispielstelle und den Beispiel-Lebenslauf](docs/workflow.md#try-it-with-sample-data)
-aus, bevor Sie eigene Daten hinzufügen oder Konten verbinden.
+- Aktuelle Stellen nach Ihren Kriterien finden und die Quellen angeben.
+- Lebenslauf oder Anschreiben anpassen, wichtige Änderungen erklären und E-Mail-Entwürfe oder Formulare vorbereiten.
+- Bestätigte Bewerbungen und Antworten erfassen und den Fortschritt privat speichern.
 
-Für Ihre eigene Suche fügen Sie Ihren Lebenslauf und Ihre Wünsche hinzu.
+Sie können bei jedem Schritt einsteigen. Die Stellensuche braucht Webzugriff.
+Für E-Mail-Entwürfe, die Bewerbungsübersicht und den Dateiexport nutzt der Skill
+die Werkzeuge Ihres Clients. Gesprächs- und Bewerbungssprache wählen Sie getrennt.
 
-```text
-Nutze $job-finder-skill. Organisiere meine Jobsuche anhand dieses Lebenslaufs und
-meiner Wünsche. Finde passende aktuelle Stellen und erkläre die Eignung. Prüfe
-für die von mir gewählten Stellen die Kontakthistorie und bereite Unterlagen
-und Entwürfe vor. Halte fest, was vorbereitet, tatsächlich eingereicht und noch
-zu prüfen ist. Sende keine Nachrichten und reiche keine Formulare ein.
-```
-
-Weitere Aufgaben:
-
-- „Erkläre diese Stelle und das Unternehmen und vergleiche sie mit meiner Erfahrung.“
-- „Behalte das Layout; passe Titel, Profil und relevante Erfahrung an diese Stelle an.“
-- „Kürze das Anschreiben und zeige mir einen Musterentwurf vor den weiteren.“
-- „Nutze meinen freigegebenen E-Mail-Stil und füge die Lebenslaufdatei als Anhang hinzu.“
-- „Gleiche gesendete Bewerbungen und Arbeitgeberantworten mit der Übersicht ab.“
-- „Bereinige doppelte Einträge und zeige eine kompakte Prüfliste.“
-- „Speichere den Kontext, damit ich auf einem anderen Gerät fortsetzen kann.“
-
-Ihre Angaben bestimmen Arbeitszeit, Beruf und Land. Die Sprache für das Gespräch
-und die Sprache der Bewerbungsunterlagen können Sie getrennt wählen.
-
-## Der Ablauf
-
-```mermaid
-flowchart LR
-    A[Profil und Wünsche] --> B[Stellen finden und prüfen]
-    B --> C[Eignung und Bedingungen erklären]
-    C --> D[Kontakthistorie prüfen]
-    D --> E[Unterlagen und Entwürfe anpassen]
-    E --> F[Ihre Prüfung und Kontrolle des Versands]
-    F --> G[Antworten und nächste Schritte erfassen]
-    G --> A
-```
-
-Siehe [Modulübersicht und vollständige Diagramme](docs/pipeline.md),
-[SVG zum Herunterladen](docs/pipeline.svg) und [praktische Dialogabläufe](docs/workflow.md).
-Das Paket enthält einen Skill mit thematischen Anleitungen. Er verwendet die für
-die Aufgabe verfügbaren Werkzeuge; eine eigene Suchmaschine oder Kontoverbindungen
-sind nicht enthalten.
+[Weitere Beispiele](docs/workflow.md) · [Vollständiger Ablauf](docs/pipeline.md) · [Ablauf als SVG](docs/pipeline.svg)
 
 ## Ihre Einstellungen und Kontrolle
 

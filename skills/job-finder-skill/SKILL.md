@@ -1,60 +1,49 @@
 ---
 name: job-finder-skill
 description: >
-  Manage a candidate's job search across professions: build a reusable profile,
-  find and evaluate vacancies, edit or translate resumes and letters, prepare
-  application drafts and forms, track submissions and interpret employer replies.
-  Use for the complete workflow or any individual stage.
+  Help job seekers find and assess vacancies, tailor or translate CVs and cover
+  letters, prepare application drafts or forms, and track submissions or employer
+  replies. Use for an entire job search or a single task.
 ---
 
 # Job Finder Skill
 
-Operate the candidate's own workflow, not the skill author's accounts. Read the
-saved personal profile first; do not infer preferences from this package's examples.
-Use the user's language for conversation and the appropriate vacancy language for
-application materials. Existing explicit user instructions override defaults here.
+Start with what the user wants to do now. Read their saved profile if available
+and use their CV, preferences and existing work. Ask only for information that
+changes the current task. Keep hard requirements separate from preferences.
+Leave unspecified details unknown. Use only the candidate's facts, preferences
+and authorized accounts. Verify profession-specific licenses and credentials.
 
-Start from the user's current goal and saved progress: setting up a search,
-finding roles, evaluating a supplied vacancy, improving documents, preparing an
-application or reviewing replies. For a broad request, operate the connected
-workflow below; for a narrow request, complete that stage without forcing the rest.
+Use the user's language for conversation and their requested language for
+application materials, defaulting to the vacancy's language.
 
-The candidate defines their profession, role level, location, hours, contract type,
-work arrangement, language and application needs. No profession, country, seniority,
-working hours or employment model is a package default. Do not inherit these values
-from the skill author's history, examples or another candidate. A missing preference
-is unknown, not permission to substitute a familiar choice. The initial inputs are
-the candidate's available CV and what they want to do
-next. Do not require every workflow stage: tailoring one supplied vacancy works
-without search, a tracker or email access. Add persistence, search, drafting and
-tracking only as needed. Check capabilities for the current action; missing Gmail
-must not block writing a CV. Treat profession-specific licensing and credentials
-as candidate facts to verify, never as technical-stack requirements.
+## Pick the task
 
-## Routing
+| What the user needs | Read |
+| --- | --- |
+| Set up a profile, change preferences or resume saved work | [Setup](references/setup.md) |
+| Find jobs, assess a listing or revisit exclusions | [Search and fit](references/search.md) |
+| Review, tailor or translate a CV or letter | [Document editing](references/editing.md) |
+| Prepare a specific application, email draft or form | [Applications](references/applications.md) |
+| Check contact history, track submissions or review replies | [Tracker](references/tracker.md) |
 
-- First run, storage or preference changes: [setup.md](references/setup.md).
-- Editing, rewriting, translating or reviewing CVs and letters: [editing.md](references/editing.md).
-- Finding/verifying roles or revisiting exclusions: [search.md](references/search.md).
-- CV, cover letters, email drafts or application forms: [applications.md](references/applications.md).
-- Tracking, responses, duplicate prevention or statistics: [tracker.md](references/tracker.md).
+Load only the references and tools needed for the request. You can assess a
+supplied vacancy or edit a CV with the supplied material alone. A missing
+connection blocks only the steps that need it.
 
 ## Connected workflow
 
-1. Build or read the candidate's factual profile, search criteria and private
-   progress. Keep desired terms separate from hard exclusions. Ask only for
-   missing information that changes the current task.
-2. Find current vacancies or inspect the one supplied. Verify hiring conditions
+1. Find current vacancies or inspect the one supplied. Verify hiring conditions
    and explain the match against candidate evidence. Separate suitable roles,
    unresolved conditions, hard blockers and closed listings.
-3. For a chosen role, prepare the requested application materials after the
+2. For a chosen role, prepare the requested application materials after the
    company-wide contact gate. Tailor or translate the CV, cover letter and email
    coherently, preserving facts and explaining consequential edits. Independent
    editing and vacancy evaluation remain available without outreach preparation.
-4. Create requested files, native unsent drafts or prepared forms with available
+3. Create requested files, native unsent drafts or prepared forms with available
    tools. Verify documents and attachments. Sending/submitting is a separate action
    requiring explicit authorization and a fresh contact-history check.
-5. Persist confirmed progress and reconcile real submissions and employer replies.
+4. Persist confirmed progress and reconcile real submissions and employer replies.
    Distinguish preparing, waiting, interview, rejection, talent pool and delivery
    failure. Report outstanding questions and the next useful action.
 
@@ -64,8 +53,7 @@ restart job search; a request to continue search must not resend applications.
 Suggest next actions in context, but do not treat a suggestion as authorization
 for another outreach, recurring work or changes to the candidate's requirements.
 
-Load only the references relevant to the request. Discover current tools by
-capability; names vary between MCP providers. Use the connected native Drive/Sheets
+Discover current tools by capability. Use the connected native Drive/Sheets
 and Gmail tools when available. Use installed document/PDF/Sheets skills for their
 formats, preserving existing templates and verifying output. Do not build a local
 parser or replacement application unless the user requests it.
