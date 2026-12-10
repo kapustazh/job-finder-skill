@@ -1,10 +1,10 @@
-<p align="center"><img src="skills/job-finder-skill/assets/white-collar.png" width="144" alt="Job Finder Skill: a white shirt collar"></p>
+<p align="center"><img src="skills/job-finder-skill/assets/job-finder-mark.png" width="144" alt="Job Finder Skill logo"></p>
 
 # Job Finder Skill
 
 **Find jobs. Prepare applications. Keep track.**
 
-[English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md)
+[English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Українська](README.uk.md)
 
 A job-search skill that brings your profile, vacancies, application documents,
 email drafts and progress into one workflow inside your AI assistant. Bring your
@@ -14,6 +14,28 @@ Continue from your current stage with your context intact.
 You choose the profession, role level, location, hours, contract type, work
 arrangement and language. The skill has no default candidate or target job.
 Your latest preferences determine what it searches for and prepares.
+
+## Install for your AI client
+
+With Node.js 22.20 or newer, run this in a terminal and select your clients.
+
+```sh
+npx skills add kapustazh/job-finder-skill --skill job-finder-skill
+```
+
+Choose Codex, Claude Code, Cursor, Gemini CLI or another supported client.
+Add `-g` to install for your user account across projects. For a private repository,
+use GitHub access configured through Git, GitHub CLI or SSH.
+[Installation for other skills and manual setup](docs/installation.md)
+
+For installation from a local Codex chat, paste this line.
+
+```text
+$skill-installer Install https://github.com/kapustazh/job-finder-skill/tree/main/skills/job-finder-skill in my user .agents/skills directory.
+```
+
+When installation finishes, open `job-finder-skill` in your client. In Codex,
+select `$job-finder-skill`.
 
 ## What it does
 
@@ -33,13 +55,10 @@ use your selected connections. New outreach requires a contact-history check.
 
 ## Getting started
 
-Copy `skills/job-finder-skill` into your Codex skills directory, commonly
-`~/.codex/skills/job-finder-skill` (`.codex/skills/job-finder-skill` under your Windows
-user profile). Refresh the session and check that `$job-finder-skill` is available.
-When updating an older installation, replace the previous skill folder and use
-the new invocation name.
+Try the [sample vacancy and CV](docs/workflow.md#try-it-with-sample-data)
+before adding your own data or connecting accounts.
 
-Attach your CV, state your preferences and ask:
+For your own search, attach your CV, state your preferences and use this prompt.
 
 ```text
 Use $job-finder-skill. Organize my job search using this CV and my preferences.
@@ -59,9 +78,8 @@ You can also ask:
 - "Clean up duplicate records and give me a compact review queue."
 - "Save my current context so I can continue on another device."
 
-Working hours, profession, country and document language come from your request,
-never from these examples. Documentation is available in English, Russian and German;
-application materials follow your chosen language.
+Your request determines working hours, profession and country. You can choose
+different languages for the conversation and application materials.
 
 ## The workflow
 
@@ -105,6 +123,6 @@ personal data in your private storage. The skill does not guarantee hiring outco
 - [Skill instructions](skills/job-finder-skill/SKILL.md)
 - [Product comparison](docs/comparison.md) and [product story and demo](docs/product.md)
 - [Acceptance scenarios and check records](docs/acceptance.md)
-- [Logo and generation prompt](docs/brand.md)
+- [Logo files](docs/brand.md)
 
 [MIT](LICENSE). Commercial distribution is permitted under the license.

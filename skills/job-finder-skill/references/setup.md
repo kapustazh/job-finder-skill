@@ -13,7 +13,8 @@ Extract document language, target audience, edit depth and template preferences
 from the request; no full profile is required. Store reusable editing preferences
 only when the user wants persistence. Before new outreach, locate the authoritative
 contact ledger from workspace instructions or the private profile and identify
-all relevant mailbox identities. Unavailable history blocks outreach, not editing.
+all relevant mailbox identities. See [first-time ledger setup](tracker.md#company-wide-contact-gate).
+Independent editing can continue while outreach history is unavailable.
 
 Use the candidate's chosen storage and available connections, such as Google Drive,
 a local folder or chat-only output. Use their existing folder/table when provided. Otherwise obtain

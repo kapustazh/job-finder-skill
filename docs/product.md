@@ -28,9 +28,6 @@ The private profile keeps facts and preferences separate, including approved
 document layout, letter style, attachments and the scope of each correction. The
 checkpoint preserves progress and next actions. See [interaction examples](workflow.md).
 
-The collar symbol represents presenting yourself professionally. It is a brand
-choice; the skill's scope is defined by candidate preferences.
-
 ## Commercial packaging proposal
 
 The deliverable is an MIT-licensed instruction skill, a profile template and
@@ -49,7 +46,7 @@ showing real candidate material or testimonials.
 This outline uses synthetic data. It is not a reconstruction of the user's video,
 which has not been supplied.
 
-1. Show the collar symbol and headline, then a candidate supplying their own CV and
+1. Show the logo and headline, then a candidate supplying their own CV and
    search preferences. Do not imply a fixed profession or employment model.
 2. Show a sourced shortlist and a fit explanation, including one unresolved
    condition. Distinguish advertised requirements from candidate evidence.

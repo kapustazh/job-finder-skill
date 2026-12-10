@@ -30,14 +30,14 @@ revised document, unsent draft or reconciled status view. The complete workflow
 connects these stages; each can also be used independently. Candidate preferences
 define profession, country, seniority, hours, contract and working arrangement.
 None is inherited from the author's search. Connections and exports depend on the
-current environment. Trilingual documentation improves accessibility; it is not
-evidence of certified translation or comprehensive local-market expertise.
+current environment. The localized READMEs help readers set up the skill in
+their preferred language.
 
 Avoid claims of guaranteed interviews, universal ATS success, automatic Google
 setup or proven conversion gains. Do not reuse another project's founder story,
 outcome statistics, artwork or brand. Career-Ops publishes a separate
 [trademark policy](https://github.com/career-ops-hq/career-ops/blob/main/TRADEMARK.md);
-Job Finder Skill uses its own name, narrative and collar symbol.
+Job Finder Skill uses its own name, narrative and logo.
 
 See [product copy and the demo outline](product.md) for a concrete presentation of
 this direction, and [acceptance scenarios](acceptance.md) for what remains to test.

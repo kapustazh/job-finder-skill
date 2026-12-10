@@ -6,6 +6,25 @@ keeping records consistent. The examples below are generalized requests, not
 transcripts or a built-in candidate profile. Every role, location, work arrangement,
 schedule, language and exclusion comes from the current candidate.
 
+## Try it with sample data
+
+Paste this into Codex after installing the skill. The vacancy and CV are fictional.
+
+```text
+Use $job-finder-skill. Evaluate this fictional vacancy using only the text below.
+Show the match, gaps and open questions, then rewrite my CV summary in two sentences.
+
+My hard requirements: remote from Spain and at most 30 hours per week.
+Vacancy: Operations Coordinator, 24–30 hours per week, remote. Requires vendor
+scheduling and spreadsheet reporting. The posting does not specify eligible countries.
+CV: Two years coordinating vendor appointments and maintaining a weekly spreadsheet
+report for a community arts centre.
+```
+
+The answer should cite the experience that matches, flag eligibility to work from
+Spain as unknown, and keep the rewrite grounded in the two CV facts. This exercise
+uses only chat and the supplied text.
+
 ## Start from the task at hand
 
 | What the user says | What the skill does | What the user receives |

@@ -2,11 +2,19 @@
 
 ## Company-wide contact gate
 
-The persistent contact ledger is separate from application statistics. Use the
-exact authoritative ledger path supplied by workspace instructions or the private
-profile; never substitute an empty new ledger for an existing one. Reconcile it
-with all relevant Gmail history and known portal applications before preparing
-new outreach and again before any authorized send. Search company/legal names,
+The persistent contact ledger records outgoing contact events separately from
+application statistics. Use the authoritative ledger named in workspace
+instructions or the private profile.
+
+For a first-time setup, confirm with the user whether a ledger already exists.
+Reuse or recover an existing ledger. If there is none, get authorization to
+create one in the chosen private storage, record its location in the profile,
+and seed it from any existing tracker, sent mail and portal records. Verify that
+the ledger is readable and writable before using it. Missing or inaccessible
+history still blocks outreach after setup.
+
+Reconcile the ledger with all relevant Gmail history and known portal applications
+before preparing new outreach and again before any authorized send. Search company/legal names,
 brands, domains, recipients and aliases across the user's relevant mailbox
 identities, without role/date limits that could hide an earlier contact. Paginate
 to completion; incomplete history, unavailable Gmail/ledger or ambiguous company

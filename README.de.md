@@ -1,10 +1,10 @@
-<p align="center"><img src="skills/job-finder-skill/assets/white-collar.png" width="144" alt="Job Finder Skill: ein weißer Hemdkragen"></p>
+<p align="center"><img src="skills/job-finder-skill/assets/job-finder-mark.png" width="144" alt="Logo von Job Finder Skill"></p>
 
 # Job Finder Skill
 
 **Stellen finden. Bewerbungen vorbereiten. Den Überblick behalten.**
 
-[English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md)
+[English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Українська](README.uk.md)
 
 Ein Skill für die Jobsuche, der Profil, Stellen, Bewerbungsunterlagen, E-Mail-Entwürfe
 und Fortschritt in Ihrem KI-Assistenten verbindet. Bringen Sie Ihren Lebenslauf und
@@ -14,6 +14,29 @@ Arbeitgeberantworten. Setzen Sie an der passenden Stelle mit Ihrem Kontext fort.
 Sie bestimmen Beruf, Erfahrungsniveau, Land, Arbeitszeit, Vertragsart, Arbeitsmodell
 und Sprache. Der Skill hat kein vorgegebenes Kandidatenprofil oder Stellenziel.
 Ihre aktuellen Wünsche bestimmen Suche und Unterlagen.
+
+## Im KI-Client installieren
+
+Führen Sie mit Node.js 22.20 oder neuer diesen Befehl im Terminal aus und wählen
+Sie Ihre Clients aus.
+
+```sh
+npx skills add kapustazh/job-finder-skill --skill job-finder-skill
+```
+
+Unterstützt werden unter anderem Codex, Claude Code, Cursor und Gemini CLI.
+Mit `-g` steht der Skill in allen Projekten Ihres Benutzerkontos zur Verfügung.
+Für private Repositories benötigen Sie Zugriff über Git, GitHub CLI oder SSH.
+[Weitere Skills und manuelle Installation](docs/installation.md)
+
+Für die Installation direkt in Codex fügen Sie diese Zeile in einen lokalen Chat ein.
+
+```text
+$skill-installer Installiere https://github.com/kapustazh/job-finder-skill/tree/main/skills/job-finder-skill im Ordner .agents/skills meines Benutzerprofils.
+```
+
+Wählen Sie nach der Installation `job-finder-skill` in Ihrem Client aus. In
+Codex rufen Sie ihn mit `$job-finder-skill` auf.
 
 ## Was der Skill übernimmt
 
@@ -34,13 +57,10 @@ neuen Kontaktaufnahme wird die Kontakthistorie geprüft.
 
 ## Erste Schritte
 
-Kopieren Sie `skills/job-finder-skill` in Ihr Codex-Skill-Verzeichnis, üblicherweise
-`~/.codex/skills/job-finder-skill` (unter Windows `.codex/skills/job-finder-skill` in
-Ihrem Benutzerprofil). Aktualisieren Sie die Sitzung und prüfen Sie, ob
-`$job-finder-skill` verfügbar ist. Ersetzen Sie bei einer älteren Installation den
-bisherigen Skill-Ordner und verwenden Sie den neuen Aufrufnamen.
+Probieren Sie die [Beispielstelle und den Beispiel-Lebenslauf](docs/workflow.md#try-it-with-sample-data)
+aus, bevor Sie eigene Daten hinzufügen oder Konten verbinden.
 
-Fügen Sie Ihren Lebenslauf und Ihre Wünsche hinzu:
+Für Ihre eigene Suche fügen Sie Ihren Lebenslauf und Ihre Wünsche hinzu.
 
 ```text
 Nutze $job-finder-skill. Organisiere meine Jobsuche anhand dieses Lebenslaufs und
@@ -60,9 +80,8 @@ Weitere Aufgaben:
 - „Bereinige doppelte Einträge und zeige eine kompakte Prüfliste.“
 - „Speichere den Kontext, damit ich auf einem anderen Gerät fortsetzen kann.“
 
-Arbeitszeit, Beruf, Land und Dokumentensprache folgen Ihrem Auftrag, nicht diesen
-Beispielen. Die Dokumentation ist auf Englisch, Russisch und Deutsch verfügbar;
-die Sprache der Bewerbungsunterlagen bestimmen Sie.
+Ihre Angaben bestimmen Arbeitszeit, Beruf und Land. Die Sprache für das Gespräch
+und die Sprache der Bewerbungsunterlagen können Sie getrennt wählen.
 
 ## Der Ablauf
 
@@ -108,6 +127,6 @@ Persönliche Daten bleiben in Ihrer privaten Ablage. Eine Einstellung wird nicht
 - [Skill-Anleitung](skills/job-finder-skill/SKILL.md)
 - [Produktvergleich](docs/comparison.md) und [Produktgeschichte und Demo](docs/product.md)
 - [Abnahmeszenarien und Prüfergebnisse](docs/acceptance.md)
-- [Logo und Generierungs-Prompt](docs/brand.md)
+- [Logodateien](docs/brand.md)
 
 [MIT](LICENSE). Die Lizenz erlaubt die kommerzielle Weitergabe.

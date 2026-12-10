@@ -54,10 +54,11 @@ outside this public repository; ignored directories do not replace access contro
 ## Persistent contact history
 
 Use the exact ledger location mandated by the user's workspace instructions;
-otherwise record their authoritative location in the private profile. Never use an
-empty replacement ledger to bypass earlier contacts. Company aliases, brands,
-domains, recipients, portal applications and all relevant mailbox identities must
-be reconciled before new outreach. Existing contact and delivery failures block
+otherwise record their authoritative location in the private profile. Follow
+[first-time ledger setup](../skills/job-finder-skill/references/tracker.md#company-wide-contact-gate)
+if none exists. Company aliases, brands, domains, recipients, portal applications
+and all relevant mailbox identities must be reconciled before new outreach.
+Existing contact and delivery failures block
 repeat contact unless the user directly requests it for the named company.
 Unavailable or uncertain history blocks outreach; independent editing can continue.
 

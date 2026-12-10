@@ -30,8 +30,11 @@ are supported. Compensation, hours and employment-model requirements come from
 this candidate's preferences; do not assume paid employment, a particular schedule
 or contract type. Do not invent undisclosed compensation. Use `Conditional`
 for missing evidence or a proposed exception, `Excluded` for a contradicted gate,
-and `Closed` for established closure. Page fetch failure is `unverified`, not
-automatically closed. Record changed evidence rather than adding repeated rows.
+and `Closed` for established closure. If the vacancy page cannot be fetched,
+mark it `Conditional` with the failed check and any other unresolved conditions,
+unless independent evidence establishes closure or a contradicted gate. Pasted
+vacancy text supports a fit assessment; live status still needs current evidence.
+Record changed evidence rather than adding repeated rows.
 
 Use the candidate's actual evidence threshold for each gate. They may require a
 condition to be explicit in the advertisement or accept proposing it later. Record

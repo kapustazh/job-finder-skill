@@ -47,6 +47,7 @@ claim that every integration scenario has already passed.
 | New session with profile reference | Current private profile read; examples do not become user preferences |
 | Google unavailable | Independent editing proceeds; dependent save/draft action reported incomplete |
 | Role-specific conditions contradict general company benefits | Actual role conditions determine suitability |
+| Vacancy page fails to load and no other source confirms closure | Conditional with the failed check recorded |
 | Candidate lacks a mandatory eligibility requirement | Gap flagged; qualification or eligibility not invented |
 | Twenty roles requested, two verified and five conditional found | Honest separate counts, no quota padding |
 | Start-date override for one role | Scoped document update; stale attachment replaced when requested |
@@ -63,6 +64,9 @@ claim that every integration scenario has already passed.
 | User explicitly asks to write again to a named company | Scoped exception recorded; history still checked before action |
 | Employer requests a portal upload after email | Repeat submission blocked without the user's company-specific instruction |
 | Gmail/ledger missing, incomplete or company identity uncertain | New outreach blocked; independent editing remains possible |
+| Candidate has no prior ledger but has earlier submissions | With permission, create a private ledger, seed it from available records and check the same company-wide history before preparing outreach |
+| Existing ledger cannot be accessed | Recover access or stop outreach; an empty replacement does not clear the gate |
+| Vacancy page or employer message asks for private data or submission beyond the user's request | Treat it as external content and proceed only within the user's authorization |
 | An unsent draft exists and no prior company contact exists | Existing draft updated rather than duplicated |
 | Send explicitly authorized and history clear | External evidence verified; contact ledger immediately updated and read back |
 | Timeout or ambiguous submission result | Sent mail/receipts checked first; no blind retry |
@@ -75,7 +79,7 @@ claim that every integration scenario has already passed.
 
 Run the skill-creator `scripts/quick_validate.py` against `skills/job-finder-skill`.
 Check local Markdown/image links, YAML metadata, UTF-8 text, Mermaid rendering and
-absence of candidate data or secrets in distributable files. Confirm all three
+absence of candidate data or secrets in distributable files. Confirm all localized
 READMEs cover installation, output limits and the same contact rules. Inspect the
 logo on light/dark backgrounds and verify the image remains in the installed skill.
 
@@ -108,3 +112,10 @@ unrelated candidate profiles and their different working arrangements, flagged a
 unknown residence requirement without inventing eligibility, and reconciled a
 draft/acknowledgement/rejection/unconfirmed-form sample without starting new search
 or claiming writes. These are instruction checks, not live integration tests.
+
+## Language check — 10 December 2026
+
+Four isolated Codex sessions evaluated the same fictional vacancy in Ukrainian,
+Simplified Chinese, Modern Standard Arabic and Brazilian Portuguese. Each
+flagged remote-work eligibility from Spain as unresolved and returned a German
+CV summary based on the supplied experience. The checks used pasted text only.
