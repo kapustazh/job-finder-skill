@@ -44,6 +44,8 @@ abgleichen und darauf hinweisen, dass das zulässige Arbeitsland noch offen ist.
 
 [Stelle und Lebenslauf aus dem Beispiel ausprobieren](docs/workflow.md#try-it-with-sample-data). Das geht im Chat ohne Kontoverknüpfung.
 
+Für ein ausführlicheres Beispiel gibt es einen [vollständigen Musterlebenslauf als PDF und eine Junior-Entwicklerstelle](docs/workflow.md#try-it-with-a-full-cv).
+
 ## Was der Skill außerdem kann
 
 - Aktuelle Stellen nach Ihren Kriterien finden und die Quellen angeben.

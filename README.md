@@ -42,6 +42,8 @@ flag the open question of whether the employer can hire in your country.
 
 [Try the fictional position and CV](docs/workflow.md#try-it-with-sample-data). It works in chat without connected accounts.
 
+For a longer example, [download a full sample CV and try a junior developer position](docs/workflow.md#try-it-with-a-full-cv).
+
 ## What else it can do
 
 - Find current listings that meet your criteria and show the source for each match.
