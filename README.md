@@ -33,13 +33,15 @@ use your selected connections. New outreach requires a contact-history check.
 
 ## Getting started
 
-Copy `skills/job-finder-skill` into your Codex skills directory, commonly
-`~/.codex/skills/job-finder-skill` (`.codex/skills/job-finder-skill` under your Windows
-user profile). Refresh the session and check that `$job-finder-skill` is available.
-When updating an older installation, replace the previous skill folder and use
-the new invocation name.
+1. Download or clone this repository. Copy the entire `skills/job-finder-skill`
+   folder into `~/.agents/skills/` (`.agents/skills/` under your Windows user
+   profile). The resulting folder should contain `job-finder-skill/SKILL.md`.
+2. Open a Codex session and select `$job-finder-skill`. If it does not appear,
+   restart Codex. When upgrading, replace the older copy so Codex finds one version.
+3. Try the [sample vacancy and CV](docs/workflow.md#try-it-with-sample-data)
+   before adding your own data or connecting accounts.
 
-Attach your CV, state your preferences and ask:
+For your own search, attach your CV, state your preferences and use this prompt.
 
 ```text
 Use $job-finder-skill. Organize my job search using this CV and my preferences.

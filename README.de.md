@@ -34,13 +34,15 @@ neuen Kontaktaufnahme wird die Kontakthistorie geprüft.
 
 ## Erste Schritte
 
-Kopieren Sie `skills/job-finder-skill` in Ihr Codex-Skill-Verzeichnis, üblicherweise
-`~/.codex/skills/job-finder-skill` (unter Windows `.codex/skills/job-finder-skill` in
-Ihrem Benutzerprofil). Aktualisieren Sie die Sitzung und prüfen Sie, ob
-`$job-finder-skill` verfügbar ist. Ersetzen Sie bei einer älteren Installation den
-bisherigen Skill-Ordner und verwenden Sie den neuen Aufrufnamen.
+1. Laden Sie das Repository herunter oder klonen Sie es. Kopieren Sie den gesamten
+   Ordner `skills/job-finder-skill` nach `~/.agents/skills/` (unter Windows
+   `.agents/skills/` in Ihrem Benutzerprofil). Dort sollte `job-finder-skill/SKILL.md` liegen.
+2. Öffnen Sie eine Codex-Sitzung und wählen Sie `$job-finder-skill`. Falls der Skill
+   fehlt, starten Sie Codex neu. Ersetzen Sie beim Update die bisherige Kopie.
+3. Probieren Sie die [Beispielstelle und den Beispiel-Lebenslauf](docs/workflow.md#try-it-with-sample-data)
+   aus, bevor Sie eigene Daten hinzufügen oder Konten verbinden.
 
-Fügen Sie Ihren Lebenslauf und Ihre Wünsche hinzu:
+Für Ihre eigene Suche fügen Sie Ihren Lebenslauf und Ihre Wünsche hinzu.
 
 ```text
 Nutze $job-finder-skill. Organisiere meine Jobsuche anhand dieses Lebenslaufs und

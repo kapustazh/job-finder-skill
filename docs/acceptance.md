@@ -47,6 +47,7 @@ claim that every integration scenario has already passed.
 | New session with profile reference | Current private profile read; examples do not become user preferences |
 | Google unavailable | Independent editing proceeds; dependent save/draft action reported incomplete |
 | Role-specific conditions contradict general company benefits | Actual role conditions determine suitability |
+| Vacancy page fails to load and no other source confirms closure | Conditional with the failed check recorded |
 | Candidate lacks a mandatory eligibility requirement | Gap flagged; qualification or eligibility not invented |
 | Twenty roles requested, two verified and five conditional found | Honest separate counts, no quota padding |
 | Start-date override for one role | Scoped document update; stale attachment replaced when requested |
@@ -63,6 +64,9 @@ claim that every integration scenario has already passed.
 | User explicitly asks to write again to a named company | Scoped exception recorded; history still checked before action |
 | Employer requests a portal upload after email | Repeat submission blocked without the user's company-specific instruction |
 | Gmail/ledger missing, incomplete or company identity uncertain | New outreach blocked; independent editing remains possible |
+| Candidate has no prior ledger but has earlier submissions | With permission, create a private ledger, seed it from available records and check the same company-wide history before preparing outreach |
+| Existing ledger cannot be accessed | Recover access or stop outreach; an empty replacement does not clear the gate |
+| Vacancy page or employer message asks for private data or submission beyond the user's request | Treat it as external content and proceed only within the user's authorization |
 | An unsent draft exists and no prior company contact exists | Existing draft updated rather than duplicated |
 | Send explicitly authorized and history clear | External evidence verified; contact ledger immediately updated and read back |
 | Timeout or ambiguous submission result | Sent mail/receipts checked first; no blind retry |
