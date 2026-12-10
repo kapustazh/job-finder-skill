@@ -6,7 +6,7 @@
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Українська](README.uk.md)
 
-Give your AI assistant a vacancy and your CV. Job Finder Skill shows where your
+Give your AI assistant a position and your CV. Job Finder Skill shows where your
 experience fits, flags what’s still unclear, and helps you tailor the application.
 You decide what gets sent.
 
@@ -34,13 +34,13 @@ $skill-installer Install https://github.com/kapustazh/job-finder-skill/tree/main
 When installation finishes, open `job-finder-skill` in your client. In Codex,
 select `$job-finder-skill`.
 
-## Try it on one vacancy
+## Try it on one position
 
 Say a remote role lists a 24–30 hour week and asks for vendor scheduling and
 spreadsheet reporting. The skill can match those requirements to your CV and
 flag the open question of whether the employer can hire in your country.
 
-[Try the fictional vacancy and CV](docs/workflow.md#try-it-with-sample-data). It works in chat without connected accounts.
+[Try the fictional position and CV](docs/workflow.md#try-it-with-sample-data). It works in chat without connected accounts.
 
 ## What else it can do
 
