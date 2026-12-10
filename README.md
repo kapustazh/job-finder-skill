@@ -2,18 +2,15 @@
 
 # Job Finder Skill
 
-**Find jobs. Prepare applications. Keep track.**
+**Find a job. Tailor your CV. Apply when you’re ready.**
 
 [English](README.md) · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Українська](README.uk.md)
 
-A job-search skill that brings your profile, vacancies, application documents,
-email drafts and progress into one workflow inside your AI assistant. Bring your
-CV and preferences, or start with a vacancy, an existing draft or replies to review.
-Continue from your current stage with your context intact.
+Give your AI assistant a vacancy and your CV. Job Finder Skill shows where your
+experience fits, flags what’s still unclear, and helps you tailor the application.
+You decide what gets sent.
 
-You choose the profession, role level, location, hours, contract type, work
-arrangement and language. The skill has no default candidate or target job.
-Your latest preferences determine what it searches for and prepares.
+<p align="center"><img src="docs/job-search-loop-figma.png" width="520" alt="Job search loop. Find job, adjust CV, apply, then repeat."></p>
 
 ## Install for your AI client
 
@@ -37,67 +34,25 @@ $skill-installer Install https://github.com/kapustazh/job-finder-skill/tree/main
 When installation finishes, open `job-finder-skill` in your client. In Codex,
 select `$job-finder-skill`.
 
-## What it does
+## Try it on one vacancy
 
-| Stage | Result |
-| --- | --- |
-| Understand your profile | Reusable facts, preferences, exclusions and current goals |
-| Find vacancies | Current opportunities checked against your criteria, with sources |
-| Evaluate a role | Requirements compared with your evidence, gaps and conditions explained |
-| Prepare documents | Tailored CV, cover letter and application email; important changes explained |
-| Prepare an application | Requested files, a native unsent email draft or a prepared form |
-| Track progress | Confirmed submissions, review items, replies, outcomes and next actions |
-| Resume later | A private profile and checkpoint for another session or device |
+Say a remote role lists a 24–30 hour week and asks for vendor scheduling and
+spreadsheet reporting. The skill can match those requirements to your CV and
+flag the open question of whether the employer can hire in your country.
 
-Use the full process or any stage on its own. Editing supplied documents needs no
-email or tracker. Live search needs web access; saving, native drafts and tracking
-use your selected connections. New outreach requires a contact-history check.
+[Try the fictional vacancy and CV](docs/workflow.md#try-it-with-sample-data). It works in chat without connected accounts.
 
-## Getting started
+## What else it can do
 
-Try the [sample vacancy and CV](docs/workflow.md#try-it-with-sample-data)
-before adding your own data or connecting accounts.
+- Find current listings that meet your criteria and show the source for each match.
+- Tailor a CV or cover letter, explain important edits, and prepare email drafts or forms.
+- Track confirmed submissions and employer replies, and save your progress privately.
 
-For your own search, attach your CV, state your preferences and use this prompt.
+Start at any step. Live search needs web access. Email drafts, tracking, and file
+exports use the tools available in your client. Choose the languages for your
+conversation and application materials separately.
 
-```text
-Use $job-finder-skill. Organize my job search using this CV and my preferences.
-Find suitable current vacancies and explain the fit. For roles I choose,
-check company contact history and prepare the documents and drafts I need.
-Track what is prepared, actually submitted and waiting for my review.
-Do not send messages or submit forms.
-```
-
-You can also ask:
-
-- "Explain this role and company, compare it with my experience and flag gaps."
-- "Keep this CV layout; adapt the title, summary and relevant experience to this role."
-- "Shorten this letter and show me one sample draft before preparing the rest."
-- "Use my approved email style and attach the actual CV file."
-- "Reconcile my sent applications and employer replies with the tracker."
-- "Clean up duplicate records and give me a compact review queue."
-- "Save my current context so I can continue on another device."
-
-Your request determines working hours, profession and country. You can choose
-different languages for the conversation and application materials.
-
-## The workflow
-
-```mermaid
-flowchart LR
-    A[Your profile and preferences] --> B[Find and verify vacancies]
-    B --> C[Explain fit and conditions]
-    C --> D[Check contact history]
-    D --> E[Tailor CV, letters and drafts]
-    E --> F[Your review and controlled submission]
-    F --> G[Track replies and next actions]
-    G --> A
-```
-
-See the [module map and detailed diagrams](docs/pipeline.md),
-[downloadable SVG](docs/pipeline.svg) and [practical interaction examples](docs/workflow.md).
-This package contains one skill with focused references. It uses available tools
-for each requested action; it does not bundle a search engine or account connections.
+[More examples](docs/workflow.md) · [Full workflow](docs/pipeline.md) · [Workflow SVG](docs/pipeline.svg)
 
 ## Your preferences and control
 
