@@ -1,4 +1,4 @@
-<p align="center"><img src="skills/job-finder-skill/assets/white-collar.png" width="144" alt="Job Finder Skill: білий комірець сорочки"></p>
+<p align="center"><img src="skills/job-finder-skill/assets/job-finder-mark.png" width="144" alt="Логотип Job Finder Skill"></p>
 
 # Job Finder Skill
 
@@ -94,6 +94,6 @@ Gmail за назвами компаній і брендів, доменами �
 - [Інструкції навички](skills/job-finder-skill/SKILL.md)
 - [Порівняння продуктів](docs/comparison.md) і [опис продукту та демонстрації](docs/product.md)
 - [Сценарії перевірки](docs/acceptance.md)
-- [Логотип і запит для його створення](docs/brand.md)
+- [Файли логотипа](docs/brand.md)
 
 Ліцензія [MIT](LICENSE) дозволяє комерційне поширення.

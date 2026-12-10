@@ -1,4 +1,4 @@
-<p align="center"><img src="skills/job-finder-skill/assets/white-collar.png" width="144" alt="Job Finder Skill: ein weißer Hemdkragen"></p>
+<p align="center"><img src="skills/job-finder-skill/assets/job-finder-mark.png" width="144" alt="Logo von Job Finder Skill"></p>
 
 # Job Finder Skill
 
@@ -109,6 +109,6 @@ Persönliche Daten bleiben in Ihrer privaten Ablage. Eine Einstellung wird nicht
 - [Skill-Anleitung](skills/job-finder-skill/SKILL.md)
 - [Produktvergleich](docs/comparison.md) und [Produktgeschichte und Demo](docs/product.md)
 - [Abnahmeszenarien und Prüfergebnisse](docs/acceptance.md)
-- [Logo und Generierungs-Prompt](docs/brand.md)
+- [Logodateien](docs/brand.md)
 
 [MIT](LICENSE). Die Lizenz erlaubt die kommerzielle Weitergabe.

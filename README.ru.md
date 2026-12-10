@@ -1,4 +1,4 @@
-<p align="center"><img src="skills/job-finder-skill/assets/white-collar.png" width="144" alt="Job Finder Skill: белый воротничок"></p>
+<p align="center"><img src="skills/job-finder-skill/assets/job-finder-mark.png" width="144" alt="Логотип Job Finder Skill"></p>
 
 # Job Finder Skill
 
@@ -107,6 +107,6 @@ flowchart LR
 - [Основной навык](skills/job-finder-skill/SKILL.md)
 - [Сравнение продуктов](docs/comparison.md) и [история продукта и сценарий демо](docs/product.md)
 - [Сценарии приёмки и результаты проверок](docs/acceptance.md)
-- [Логотип и промпт генерации](docs/brand.md)
+- [Файлы логотипа](docs/brand.md)
 
 [MIT](LICENSE). Лицензия разрешает коммерческое распространение.

@@ -1,4 +1,4 @@
-<p align="center"><img src="skills/job-finder-skill/assets/white-collar.png" width="144" alt="Job Finder Skill: a white shirt collar"></p>
+<p align="center"><img src="skills/job-finder-skill/assets/job-finder-mark.png" width="144" alt="Job Finder Skill logo"></p>
 
 # Job Finder Skill
 
@@ -106,6 +106,6 @@ personal data in your private storage. The skill does not guarantee hiring outco
 - [Skill instructions](skills/job-finder-skill/SKILL.md)
 - [Product comparison](docs/comparison.md) and [product story and demo](docs/product.md)
 - [Acceptance scenarios and check records](docs/acceptance.md)
-- [Logo and generation prompt](docs/brand.md)
+- [Logo files](docs/brand.md)
 
 [MIT](LICENSE). Commercial distribution is permitted under the license.
