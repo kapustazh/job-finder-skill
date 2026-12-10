@@ -25,6 +25,28 @@ The answer should cite the experience that matches, flag eligibility to work fro
 Spain as unknown, and keep the rewrite grounded in the two CV facts. This exercise
 uses only chat and the supplied text.
 
+## Try it with a full CV
+
+Download and attach the [fictional junior developer CV](examples/sample-junior-developer-cv.pdf).
+It includes independent work, a team hackathon project, a coding bootcamp and
+previous retail experience. Paste this prompt into your chat.
+
+```text
+Use $job-finder-skill with the attached sample CV. Assess my fit for the fictional
+position below, revise my CV summary, and draft a short cover letter in English.
+Use only the supplied facts. Keep the candidate's contribution to team projects
+clear. Return the drafts here in chat.
+
+Position: Junior Python Developer at Example Studio, hybrid in Berlin.
+The team wants someone who has built Python web endpoints, worked with a
+relational database, used Git in a team, and written basic automated tests.
+PostgreSQL and Docker are nice to have. Bootcamp and personal projects count.
+```
+
+Look for Flask, SQLite, Git and pytest evidence in the result. PostgreSQL and
+Docker should stay gaps. The cover letter should credit the candidate for the
+hackathon endpoints and leave the interface and presentation with the teammates.
+
 ## Start from the task at hand
 
 | What the user says | What the skill does | What the user receives |
